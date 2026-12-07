@@ -1,0 +1,36 @@
+dotnet build SPICE.NET.slnx -c Release --no-restore -t:Rebuild -m:2
+
+  SPICE.NET.Core -> src\SPICE.NET.Core\bin\Release\net10.0\SPICE.NET.Core.dll
+  SPICE.NET.Data -> src\SPICE.NET.Data\bin\Release\net10.0\SPICE.NET.Data.dll
+  SPICE.NET.Provider -> src\SPICE.NET.Provider\bin\Release\net10.0\SPICE.NET.Provider.dll
+  SPICE.NET.Cli -> src\SPICE.NET.Cli\bin\Release\net10.0\SPICE.NET.Cli.dll
+  SPICE.NET.Validation -> tests\SPICE.NET.Validation\bin\Release\net10.0\SPICE.NET.Validation.dll
+
+ビルドに成功しました。
+    0 個の警告
+    0 エラー
+
+経過時間 00:00:04.37
+
+./tests/SPICE.NET.Validation/cli-smoke.ps1
+
+PASS  time schema 2 record-only replay: UTC leap, verified output, picosecond and pin tamper rejection
+PASS  orbit record-only replay: six state components, all diagnostics, altered expected position rejected
+PASS  CLI help, WGS84 and precession output-bit replay, JSON validation and failure envelopes
+
+./tests/SPICE.NET.Validation/frame-cli-smoke.ps1
+
+PASS  five-frame CLI: SOFA ECEF, reverse, record-only replay, altered output/pin/stage/payload rejection, 20 directed routes
+
+py tests/SPICE.NET.Validation/sgp4_cli_smoke.py
+
+PASS  SGP4 CLI: 12 evaluations, WGS-72/84, near/deep and negative/zero/positive time; 1/2/4 workers, 0 differing state bits
+PASS  SGP4 standalone replay: 12/12 after store removal; expected bits and embedded bytes tamper rejected
+PASS  two-body and SGP4 CLI host cap 2 refused request 4; invalid host configuration and TLE coverage returned no states
+
+lean --version; lean -j 2 <each file>
+
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+PASS EllipticAlgebra.lean
+PASS EarthRotationAlgebra.lean
+PASS TimeAndCoordinates.lean

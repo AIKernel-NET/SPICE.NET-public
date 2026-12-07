@@ -1,0 +1,622 @@
+{
+  "schema": "spicenet.three-engine-accuracy.v1",
+  "passed": true,
+  "minimumRequiredDigits": 9,
+  "targetDigits": 12,
+  "conditions": {
+    "workload": "DE440s Earth\u2013Moon bidirectional geometric state",
+    "manifestDigestEncoding": "SHA-256 of compact System.Text.Json UTF-8, camelCase, properties in report order",
+    "profile": {
+      "operation": "SpkKernel.EvaluateBatch",
+      "frameNaifId": 1,
+      "frame": "J2000",
+      "correction": "geometric (NONE)",
+      "units": "km, km/s",
+      "time": "ET / TDB seconds past J2000",
+      "rowOrder": "ascending ET; at every epoch 301 relative to 399, then 399 relative to 301",
+      "failurePolicy": "StrictFailClosed"
+    },
+    "profileSha256": "FB1F44E13C2EAB58C97EDBB49904B4B2170D078E24183E147ED6E69763487BE3",
+    "assets": [
+      {
+        "file": "de440s.bsp",
+        "bytes": 32726016,
+        "sha256": "C1C7FEEAB882263FC493A9D5A5B2DDD71B54826CDF65D8D17A76126B260A49F2",
+        "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp"
+      }
+    ],
+    "assetSetSha256": "F7B6DFF7190F6F8BD1838F7ED3627FE54DB9DAE24F537DE1A29E9E673410F1DE",
+    "timeGrid": {
+      "count": 10000,
+      "first": 0,
+      "last": 35996400,
+      "stepSeconds": 3600,
+      "sha256LittleEndianBinary64": "9FFAB0A8BD3B5B81E3B2464B4BEFCACA50698898EA579955F50A9909BF861D80"
+    },
+    "stateCount": 20000,
+    "logicalPayloadBytesPerState": 68,
+    "hardware": {
+      "processorsAvailable": 8,
+      "cpu": "Intel(R) Xeon(R) E-2174G CPU @ 3.80GHz",
+      "osDescription": "Microsoft Windows 10.0.26300",
+      "processArchitecture": "X64",
+      "frameworkDescription": ".NET 10.0.15"
+    },
+    "warmup": 0,
+    "repetitions": 2,
+    "chunkSize": 32,
+    "timerFrequencyHz": 10000000,
+    "coreAssemblySha256": "50FE490201DC3D0548D54BA3532901479511FE900E3A52FAAD51D16D14BBDF20",
+    "runnerAssemblySha256": "7C1B85A54102D2B580E69B6961FFD9AC04D38CF8315524F711AA8A2E4A5592E5"
+  },
+  "oracle": {
+    "toolkitVersion": "CSPICE_N0067",
+    "generator": "SpiceyPy 8.4.0 spkgeo",
+    "sha256": "73A1B781419F8C8B280BE1B24FBD32E309DCEF52421E876F65C664C8D1C1AF20",
+    "bytes": 960000
+  },
+  "adapterAssemblySha256": "EBD76003C3CBE4050C9E55997D1B49833FB00CF0291BAC2357A420DBBE2E70A7",
+  "librarySha256": "06A87F169049F7F913BD071A1DED6768333C4CA6AA8458017C69B514A26CBE19",
+  "routes": [
+    {
+      "options": {
+        "engine": "Meridian",
+        "dispatch": "Direct",
+        "maxDegreeOfParallelism": 1,
+        "chunkSize": 32,
+        "failurePolicy": "StrictFailClosed"
+      },
+      "logicalChunkCount": 625,
+      "fallbacks": [],
+      "buildId": "839e618c-8613-430f-a8e8-879bb1168074",
+      "routeValidationVersion": 2,
+      "fallbackCount": 0,
+      "appliedSpkStateLimit": 1048576
+    },
+    {
+      "options": {
+        "engine": "Geodesic",
+        "dispatch": "Direct",
+        "maxDegreeOfParallelism": 1,
+        "chunkSize": 32,
+        "failurePolicy": "StrictFailClosed"
+      },
+      "logicalChunkCount": 625,
+      "fallbacks": [],
+      "buildId": "839e618c-8613-430f-a8e8-879bb1168074",
+      "routeValidationVersion": 2,
+      "fallbackCount": 0,
+      "appliedSpkStateLimit": 1048576
+    },
+    {
+      "options": {
+        "engine": "Cspice",
+        "dispatch": "Direct",
+        "maxDegreeOfParallelism": 1,
+        "chunkSize": 32,
+        "failurePolicy": "StrictFailClosed"
+      },
+      "logicalChunkCount": 625,
+      "fallbacks": [],
+      "buildId": "839e618c-8613-430f-a8e8-879bb1168074",
+      "routeValidationVersion": 3,
+      "fallbackCount": 0,
+      "appliedSpkStateLimit": 1048576,
+      "cspice": {
+        "toolkitVersion": "CSPICE_N0067",
+        "librarySha256": "06A87F169049F7F913BD071A1DED6768333C4CA6AA8458017C69B514A26CBE19"
+      }
+    }
+  ],
+  "repeatGates": {
+    "Meridian": {
+      "stateRows": 20000,
+      "comparedComponents": 120000,
+      "differentComponents": 0,
+      "differentBits": 0,
+      "nonfiniteComponents": 0,
+      "firstFailedRow": null,
+      "firstFailedComponent": null,
+      "passed": true
+    },
+    "Geodesic": {
+      "stateRows": 20000,
+      "comparedComponents": 120000,
+      "differentComponents": 0,
+      "differentBits": 0,
+      "nonfiniteComponents": 0,
+      "firstFailedRow": null,
+      "firstFailedComponent": null,
+      "passed": true
+    },
+    "Cspice": {
+      "stateRows": 20000,
+      "comparedComponents": 120000,
+      "differentComponents": 0,
+      "differentBits": 0,
+      "nonfiniteComponents": 0,
+      "firstFailedRow": null,
+      "firstFailedComponent": null,
+      "passed": true
+    }
+  },
+  "geodesicFourWorkerRoute": {
+    "options": {
+      "engine": "Geodesic",
+      "dispatch": "Chunked",
+      "maxDegreeOfParallelism": 4,
+      "chunkSize": 32,
+      "failurePolicy": "StrictFailClosed"
+    },
+    "logicalChunkCount": 625,
+    "fallbacks": [],
+    "buildId": "839e618c-8613-430f-a8e8-879bb1168074",
+    "routeValidationVersion": 2,
+    "fallbackCount": 0,
+    "appliedSpkStateLimit": 1048576
+  },
+  "geodesicFourWorkerGate": {
+    "stateRows": 20000,
+    "comparedComponents": 120000,
+    "differentComponents": 0,
+    "differentBits": 0,
+    "nonfiniteComponents": 0,
+    "firstFailedRow": null,
+    "firstFailedComponent": null,
+    "passed": true
+  },
+  "pairwise": [
+    {
+      "reference": "Meridian",
+      "evaluated": "Geodesic",
+      "bits": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 0,
+        "differentBits": 0,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": null,
+        "firstFailedComponent": null,
+        "passed": true
+      },
+      "accuracy": {
+        "stateSha256": "764C25B876CED40DBEC8F64102280C6E0EC4293F8F302E9C9F33343CC0FDF5E6",
+        "precision": {
+          "components": 120000,
+          "minimumDigits": 17,
+          "p01Digits": 17,
+          "medianDigits": 17,
+          "histogramZeroThroughSeventeen": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            120000
+          ],
+          "meetsMinimumNine": true,
+          "meetsTargetTwelve": true
+        },
+        "worstDigits": {
+          "row": 0,
+          "target": 301,
+          "observer": 399,
+          "et": 0,
+          "component": "x",
+          "oracle": -291608.3846334354,
+          "computed": -291608.3846334354,
+          "absoluteError": 0
+        },
+        "maximumPositionComponentErrorKm": {
+          "row": 0,
+          "target": 301,
+          "observer": 399,
+          "et": 0,
+          "component": "x",
+          "oracle": -291608.3846334354,
+          "computed": -291608.3846334354,
+          "absoluteError": 0
+        },
+        "maximumVelocityComponentErrorKmPerSecond": {
+          "row": 0,
+          "target": 301,
+          "observer": 399,
+          "et": 0,
+          "component": "vx",
+          "oracle": 0.643531387719033,
+          "computed": 0.643531387719033,
+          "absoluteError": 0
+        }
+      }
+    },
+    {
+      "reference": "Cspice",
+      "evaluated": "Meridian",
+      "bits": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 74072,
+        "differentBits": 157032,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": 0,
+        "firstFailedComponent": 0,
+        "passed": false
+      },
+      "accuracy": {
+        "stateSha256": "764C25B876CED40DBEC8F64102280C6E0EC4293F8F302E9C9F33343CC0FDF5E6",
+        "precision": {
+          "components": 120000,
+          "minimumDigits": 12,
+          "p01Digits": 15,
+          "medianDigits": 16,
+          "histogramZeroThroughSeventeen": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            92,
+            994,
+            53892,
+            19086,
+            45928
+          ],
+          "meetsMinimumNine": true,
+          "meetsTargetTwelve": true
+        },
+        "worstDigits": {
+          "row": 530,
+          "target": 301,
+          "observer": 399,
+          "et": 954000,
+          "component": "vx",
+          "oracle": -1.4379853101481836E-05,
+          "computed": -1.4379853101490501E-05,
+          "absoluteError": 8.665147050411492E-18
+        },
+        "maximumPositionComponentErrorKm": {
+          "row": 950,
+          "target": 301,
+          "observer": 399,
+          "et": 1710000,
+          "component": "y",
+          "oracle": 281678.7829671913,
+          "computed": 281678.78296719154,
+          "absoluteError": 2.3283064365386963E-10
+        },
+        "maximumVelocityComponentErrorKmPerSecond": {
+          "row": 882,
+          "target": 301,
+          "observer": 399,
+          "et": 1587600,
+          "component": "vx",
+          "oracle": -1.0729467916183206,
+          "computed": -1.0729467916183213,
+          "absoluteError": 6.661338147750939E-16
+        }
+      }
+    },
+    {
+      "reference": "Cspice",
+      "evaluated": "Geodesic",
+      "bits": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 74072,
+        "differentBits": 157032,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": 0,
+        "firstFailedComponent": 0,
+        "passed": false
+      },
+      "accuracy": {
+        "stateSha256": "764C25B876CED40DBEC8F64102280C6E0EC4293F8F302E9C9F33343CC0FDF5E6",
+        "precision": {
+          "components": 120000,
+          "minimumDigits": 12,
+          "p01Digits": 15,
+          "medianDigits": 16,
+          "histogramZeroThroughSeventeen": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            92,
+            994,
+            53892,
+            19086,
+            45928
+          ],
+          "meetsMinimumNine": true,
+          "meetsTargetTwelve": true
+        },
+        "worstDigits": {
+          "row": 530,
+          "target": 301,
+          "observer": 399,
+          "et": 954000,
+          "component": "vx",
+          "oracle": -1.4379853101481836E-05,
+          "computed": -1.4379853101490501E-05,
+          "absoluteError": 8.665147050411492E-18
+        },
+        "maximumPositionComponentErrorKm": {
+          "row": 950,
+          "target": 301,
+          "observer": 399,
+          "et": 1710000,
+          "component": "y",
+          "oracle": 281678.7829671913,
+          "computed": 281678.78296719154,
+          "absoluteError": 2.3283064365386963E-10
+        },
+        "maximumVelocityComponentErrorKmPerSecond": {
+          "row": 882,
+          "target": 301,
+          "observer": 399,
+          "et": 1587600,
+          "component": "vx",
+          "oracle": -1.0729467916183206,
+          "computed": -1.0729467916183213,
+          "absoluteError": 6.661338147750939E-16
+        }
+      }
+    }
+  ],
+  "versusOracle": [
+    {
+      "reference": "PinnedCspiceN0067",
+      "evaluated": "Meridian",
+      "bits": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 74072,
+        "differentBits": 157032,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": 0,
+        "firstFailedComponent": 0,
+        "passed": false
+      },
+      "accuracy": {
+        "stateSha256": "764C25B876CED40DBEC8F64102280C6E0EC4293F8F302E9C9F33343CC0FDF5E6",
+        "precision": {
+          "components": 120000,
+          "minimumDigits": 12,
+          "p01Digits": 15,
+          "medianDigits": 16,
+          "histogramZeroThroughSeventeen": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            92,
+            994,
+            53892,
+            19086,
+            45928
+          ],
+          "meetsMinimumNine": true,
+          "meetsTargetTwelve": true
+        },
+        "worstDigits": {
+          "row": 530,
+          "target": 301,
+          "observer": 399,
+          "et": 954000,
+          "component": "vx",
+          "oracle": -1.4379853101481836E-05,
+          "computed": -1.4379853101490501E-05,
+          "absoluteError": 8.665147050411492E-18
+        },
+        "maximumPositionComponentErrorKm": {
+          "row": 950,
+          "target": 301,
+          "observer": 399,
+          "et": 1710000,
+          "component": "y",
+          "oracle": 281678.7829671913,
+          "computed": 281678.78296719154,
+          "absoluteError": 2.3283064365386963E-10
+        },
+        "maximumVelocityComponentErrorKmPerSecond": {
+          "row": 882,
+          "target": 301,
+          "observer": 399,
+          "et": 1587600,
+          "component": "vx",
+          "oracle": -1.0729467916183206,
+          "computed": -1.0729467916183213,
+          "absoluteError": 6.661338147750939E-16
+        }
+      }
+    },
+    {
+      "reference": "PinnedCspiceN0067",
+      "evaluated": "Geodesic",
+      "bits": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 74072,
+        "differentBits": 157032,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": 0,
+        "firstFailedComponent": 0,
+        "passed": false
+      },
+      "accuracy": {
+        "stateSha256": "764C25B876CED40DBEC8F64102280C6E0EC4293F8F302E9C9F33343CC0FDF5E6",
+        "precision": {
+          "components": 120000,
+          "minimumDigits": 12,
+          "p01Digits": 15,
+          "medianDigits": 16,
+          "histogramZeroThroughSeventeen": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            92,
+            994,
+            53892,
+            19086,
+            45928
+          ],
+          "meetsMinimumNine": true,
+          "meetsTargetTwelve": true
+        },
+        "worstDigits": {
+          "row": 530,
+          "target": 301,
+          "observer": 399,
+          "et": 954000,
+          "component": "vx",
+          "oracle": -1.4379853101481836E-05,
+          "computed": -1.4379853101490501E-05,
+          "absoluteError": 8.665147050411492E-18
+        },
+        "maximumPositionComponentErrorKm": {
+          "row": 950,
+          "target": 301,
+          "observer": 399,
+          "et": 1710000,
+          "component": "y",
+          "oracle": 281678.7829671913,
+          "computed": 281678.78296719154,
+          "absoluteError": 2.3283064365386963E-10
+        },
+        "maximumVelocityComponentErrorKmPerSecond": {
+          "row": 882,
+          "target": 301,
+          "observer": 399,
+          "et": 1587600,
+          "component": "vx",
+          "oracle": -1.0729467916183206,
+          "computed": -1.0729467916183213,
+          "absoluteError": 6.661338147750939E-16
+        }
+      }
+    },
+    {
+      "reference": "PinnedCspiceN0067",
+      "evaluated": "Cspice",
+      "bits": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 0,
+        "differentBits": 0,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": null,
+        "firstFailedComponent": null,
+        "passed": true
+      },
+      "accuracy": {
+        "stateSha256": "73A1B781419F8C8B280BE1B24FBD32E309DCEF52421E876F65C664C8D1C1AF20",
+        "precision": {
+          "components": 120000,
+          "minimumDigits": 17,
+          "p01Digits": 17,
+          "medianDigits": 17,
+          "histogramZeroThroughSeventeen": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            120000
+          ],
+          "meetsMinimumNine": true,
+          "meetsTargetTwelve": true
+        },
+        "worstDigits": {
+          "row": 0,
+          "target": 301,
+          "observer": 399,
+          "et": 0,
+          "component": "x",
+          "oracle": -291608.38463343546,
+          "computed": -291608.38463343546,
+          "absoluteError": 0
+        },
+        "maximumPositionComponentErrorKm": {
+          "row": 0,
+          "target": 301,
+          "observer": 399,
+          "et": 0,
+          "component": "x",
+          "oracle": -291608.38463343546,
+          "computed": -291608.38463343546,
+          "absoluteError": 0
+        },
+        "maximumVelocityComponentErrorKmPerSecond": {
+          "row": 0,
+          "target": 301,
+          "observer": 399,
+          "et": 0,
+          "component": "vx",
+          "oracle": 0.6435313877190327,
+          "computed": 0.6435313877190327,
+          "absoluteError": 0
+        }
+      }
+    }
+  ]
+}

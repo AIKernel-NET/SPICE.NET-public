@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Independent managed CPU orbital dynamics.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="SPICE.NET.Data" />
+    <InternalsVisibleTo Include="SPICE.NET.Cspice" />
+    <InternalsVisibleTo Include="SPICE.NET.Cli" />
+    <InternalsVisibleTo Include="SPICE.NET.Validation" />
+  </ItemGroup>
+</Project>

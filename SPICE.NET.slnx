@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SPICE.NET.Cli/SPICE.NET.Cli.csproj" />
+    <Project Path="src/SPICE.NET.Core/SPICE.NET.Core.csproj" />
+    <Project Path="src/SPICE.NET.Cspice/SPICE.NET.Cspice.csproj" />
+    <Project Path="src/SPICE.NET.Data/SPICE.NET.Data.csproj" />
+    <Project Path="src/SPICE.NET.Provider/SPICE.NET.Provider.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SPICE.NET.CspiceValidation/SPICE.NET.CspiceValidation.csproj" />
+    <Project Path="tests/SPICE.NET.PhasePrefetch/SPICE.NET.PhasePrefetch.csproj" />
+    <Project Path="tests/SPICE.NET.ThreeEngineValidation/SPICE.NET.ThreeEngineValidation.csproj" />
+    <Project Path="tests/SPICE.NET.Validation/SPICE.NET.Validation.csproj" />
+  </Folder>
+</Solution>

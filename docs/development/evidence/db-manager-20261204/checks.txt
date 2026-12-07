@@ -1,0 +1,54 @@
+dotnet build SPICE.NET.slnx -c Release --no-restore -m:2
+  SPICE.NET.Core -> src\SPICE.NET.Core\bin\Release\net10.0\SPICE.NET.Core.dll
+  SPICE.NET.Data -> src\SPICE.NET.Data\bin\Release\net10.0\SPICE.NET.Data.dll
+  SPICE.NET.Validation -> tests\SPICE.NET.Validation\bin\Release\net10.0\SPICE.NET.Validation.dll
+  SPICE.NET.Provider -> src\SPICE.NET.Provider\bin\Release\net10.0\SPICE.NET.Provider.dll
+  SPICE.NET.Cli -> src\SPICE.NET.Cli\bin\Release\net10.0\SPICE.NET.Cli.dll
+
+ビルドに成功しました。
+    0 個の警告
+    0 エラー
+
+経過時間 00:00:28.47
+exit 0
+
+lean -j 2 (each checked file)
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+PASS EllipticAlgebra.lean
+PASS EarthRotationAlgebra.lean
+PASS TimeAndCoordinates.lean
+PASS AssetSetCoverage.lean
+exit 0
+
+py -B tests/SPICE.NET.Validation/db_cli_smoke.py
+PASS  DB CLI: four asset sets, UTC noon -> TT 64.184 s; frame position vs SOFA; Vanguard position vs Vallado; circular two-body state vs analytical result
+PASS  DB CLI: out-of-period load and calculation refused with asset and interval; four loads and four calculations replayed after deleting store; expected digest tamper rejected
+PASS  DB frame: hash-valid stale LSK and observed EOP refused for 2016-12-31; both assets named, no position returned
+exit 0
+
+py -B tests/SPICE.NET.Validation/replay_limits_smoke.py
+PASS  75000-byte standalone replay at wire limit, one byte over rejected; invalid host setting and untrusted archive-declared limits rejected
+PASS  DB replay enforces decoded aggregate across two payloads; DB member arrays rejected before binding at 257
+PASS  SGP4 unknown schema, missing elapsed time and runtime mismatch distinguished; matching recorded values do not authenticate source labels
+exit 0
+
+& ./tests/SPICE.NET.Validation/cli-smoke.ps1
+PASS  time schema 2 record-only replay: UTC leap, verified output, picosecond and pin tamper rejection
+PASS  orbit record-only replay: six state components, all diagnostics, altered expected position rejected
+PASS  CLI help, WGS84 and precession output-bit replay, JSON validation and failure envelopes
+exit 0
+
+& ./tests/SPICE.NET.Validation/frame-cli-smoke.ps1
+PASS  five-frame CLI: SOFA ECEF, reverse, record-only replay, altered output/pin/stage/payload rejection, 20 directed routes
+exit 0
+
+py -B tests/SPICE.NET.Validation/sgp4_cli_smoke.py
+PASS  SGP4 batch: a warmed cache still rejects non-UTC coverage and changed source fragment
+PASS  SGP4 CLI: 12 evaluations, WGS-72/84, near/deep and negative/zero/positive time; 1/2/4 workers, 0 differing state bits
+PASS  SGP4 standalone replay: 12/12 after store removal; expected bits and embedded bytes tamper rejected
+PASS  two-body and SGP4 CLI host cap 2 refused request 4; invalid host configuration and TLE coverage returned no states
+exit 0
+
+db-fetch and db-time: NASA/NAIF HTTPS integration (PowerShell displayed acquisition time in JST)
+{"source":"https://naif.jpl.nasa.gov/pub/naif/generic_kernels/lsk/naif0012.tls","sha256":"678E32BDB5A744117A467CD9601CD6B373F0E9BC9BBDE1371D5EEE39600A039B","length":5257,"acquiredUtc":"2026-12-04T01:30:58.0795589+09:00","setSha256":"9A9E75BC233F81260AE936965CBB6B777B58D5FF69F72148F823FC2DF7AC39DB","ttNanoseconds":"64184000000"}
+exit 0

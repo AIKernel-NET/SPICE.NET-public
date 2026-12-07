@@ -1,0 +1,87 @@
+PASS  NAIF naif0012.tls: 5257 bytes, 28 rows, 27 positive transitions, SHA-256 678E32BDB5A744117A467CD9601CD6B373F0E9BC9BBDE1371D5EEE39600A039B
+Time reference |delta|: str2et_c=397 ns; et2utc_c=37 ns
+Time review boundary Tdb 12761406633 ns => Tt 12761479365500 ps, round trip 0 ps
+Time review boundary Tdb 12761406634 ns => Tt 12761479366500 ps, round trip 0 ps
+Time review boundary Tt 15800000105901745 ns => Tdb 15800000105965356500 ps, round trip 0 ps
+Time ps collision TDB 12762898779290/12762898779291 => TT 12762971511790, measured maximum round trip 1 ps
+Time ps gap TT 15800000107444210604 => IterationLimit at 8 and 64; no output
+PASS  27 UTC leap boundaries (1 ns), exact TAI/TT origin, all 16 scale pairs, JSON replay and coverage
+Precession Pmat76 column 1 |dx,dy,dz|=0.000E+000,1.084E-019,5.421E-020
+Precession Pmat76 column 2 |dx,dy,dz|=0.000E+000,0.000E+000,0.000E+000
+Precession Pmat76 column 3 |dx,dy,dz|=0.000E+000,2.647E-023,0.000E+000
+PASS  precession J2000 identity, inverse max |dr|=2.037E-012 km, model limits and replay
+Nutation |dpsi,deps,eqeq94|=1.169E-019,2.711E-020,1.071E-018 rad
+Nutm80 column 1 |dx,dy,dz|=0.000E+000,1.050E-019,4.574E-020
+Nutm80 column 2 |dx,dy,dz|=1.050E-019,0.000E+000,2.846E-018
+Nutm80 column 3 |dx,dy,dz|=4.574E-020,1.439E-017,0.000E+000
+TEME zero-meridian to TOD |dRA|=1.084E-019 rad
+Vallado Rev2 (using observed IERS values) |dx,dy,dz|=2.771881E-004, 7.283199E-005, 4.523819E-005 km
+TEME roundtrip |dx,dy,dz|=9.094947E-013, 9.094947E-013, 9.094947E-013 km
+Vallado Rev2 (using published EOP) |dx,dy,dz|=1.318237E-005, 1.730718E-006, 4.887897E-008 km
+Earth rotation ERFA GMST82 |delta|=5.995204E-015 rad
+Asset-set review 2016-12-31 noon: Terrestrial/InconsistentAssetSet; LSK old-lsk/missing-2017 [1972-01-01, 2025-12-31] and EOP IERS-A/selected-20261203 [2016-12-31, 2017-01-02] disagree on 2016-12-31 UTC: leap=0 s, daily DUT1 change=0.9990422000000001 s; no position
+PASS  Earth orientation: UTC leap, observed-only EOP, inclusive endpoints, resource limits and JSON replay
+Full frame chain / SOFA |dx,dy,dz|=1.296E-011,1.819E-012,9.095E-013 km; |dlat,dlon|=3.792E-012,1.554E-015 rad; |dh|=1.364E-012 km
+Full chain |dlat| vs decimal bisection=0.000E+000 rad; geodetic reconstruction=2.145E-012 km
+Full frame chain reverse |dr|=3.750E-012 km; JSON replay of all five stages verified
+PASS  batch max degree 1: 0, 1, 24, 512 objects; 0 bit differences; 512-object median of 7 = 1.854 ms
+PASS  batch max degree 2: 0, 1, 24, 512 objects; 0 bit differences; 512-object median of 7 = 7.078 ms
+PASS  batch max degree 4: 0, 1, 24, 512 objects; 0 bit differences; 512-object median of 7 = 21.580 ms
+PASS  ordered batch replay, deterministic failures, object limits; 40-way performance unmeasured
+WGS84 / SOFA gd2gc  |dx|=0.0000E+000 km  |dy|=5.1159E-013 km  |dz|=0.0000E+000 km
+WGS84 / SOFA gc2gd  |dlat|=0.0000E+000 rad  |dlon|=0.0000E+000 rad  |dheight|=6.4032E-013 km  reconstruction=4.5475E-013 km; iterations=5
+PASS  WGS84 axes, underground/near-pole/high-altitude round trips, JSON replay, fail-closed inputs and resources
+PASS  acquisition failures: partial HTTP body=transport (IOException -> EndOfStreamException), wrong SHA-256=integrity, blocked destination=storage
+PASS  kernel store: 5257 bytes verified on reopen, 2 versions, 4 concurrent receipts, tamper rejected
+PASS  pinned HTTP retrieval, size limit, integrity, missing source and cancellation (offline)
+PASS  TLE: NOAA 14 2/3 lines, UTC epoch ticks, both checksums, catalog identity, fixed columns and element ranges
+SGP4 reference 5 NearEarth: n=13 time=[0,4320] min max |dr|=6.81920671E-09 km |dv|=7.70480217E-10 km/s
+SGP4 reference 4632 DeepSpace: n=5 time=[-5184,0] min max |dr|=5.97163001E-09 km |dv|=6.52034924E-10 km/s
+SGP4 reference 6251 NearEarth: n=25 time=[0,2880] min max |dr|=7.26646587E-09 km |dv|=6.89381874E-10 km/s
+SGP4 reference 8195 DeepSpace: n=25 time=[0,2880] min max |dr|=6.49625612E-09 km |dv|=6.70086365E-10 km/s
+SGP4 reference 9880 DeepSpace: n=25 time=[0,2880] min max |dr|=7.02685471E-09 km |dv|=8.52868551E-10 km/s
+SGP4 reference 9998 DeepSpace: n=14 time=[-1440,0] min max |dr|=7.84312294E-09 km |dv|=7.53962589E-10 km/s
+SGP4 reference 11801 DeepSpace: n=5 time=[0,1440] min max |dr|=6.87872788E-09 km |dv|=5.38752583E-10 km/s
+SGP4 reference 14128 DeepSpace: n=25 time=[0,2880] min max |dr|=6.95143848E-09 km |dv|=6.78237919E-10 km/s
+SGP4 reference 16925 DeepSpace: n=13 time=[0,1440] min max |dr|=8.09569741E-09 km |dv|=6.66114051E-10 km/s
+SGP4 reference 20413 DeepSpace: n=26 time=[0,4320] min max |dr|=7.76820551E-09 km |dv|=7.35320101E-10 km/s
+SGP4 reference 21897 DeepSpace: n=25 time=[0,2880] min max |dr|=7.58415193E-09 km |dv|=6.62827669E-10 km/s
+SGP4 reference 22312 NearEarth: n=23 time=[0,474.2028672] min max |dr|=6.46987327E-09 km |dv|=6.75230007E-10 km/s
+SGP4 reference 22674 DeepSpace: n=25 time=[0,2880] min max |dr|=7.24423623E-09 km |dv|=7.649746E-10 km/s
+SGP4 reference 23177 DeepSpace: n=13 time=[0,1440] min max |dr|=7.11152418E-09 km |dv|=7.49606462E-10 km/s
+SGP4 reference 23333 DeepSpace: n=15 time=[0,1600] min max |dr|=7.06901502E-09 km |dv|=6.8654707E-10 km/s
+SGP4 reference 23599 DeepSpace: n=37 time=[0,720] min max |dr|=7.67801284E-09 km |dv|=7.11098883E-10 km/s
+SGP4 reference 24208 DeepSpace: n=13 time=[0,1440] min max |dr|=6.48531739E-09 km |dv|=6.54992238E-10 km/s
+SGP4 reference 25954 DeepSpace: n=26 time=[-1440,1440] min max |dr|=7.54809084E-09 km |dv|=7.37348284E-10 km/s
+SGP4 reference 26900 DeepSpace: n=4 time=[0,9400] min max |dr|=5.65023507E-09 km |dv|=4.55608575E-10 km/s
+SGP4 reference 26975 DeepSpace: n=25 time=[0,2880] min max |dr|=7.62464419E-09 km |dv|=8.02089224E-10 km/s
+SGP4 reference 28057 NearEarth: n=25 time=[0,2880] min max |dr|=6.76847506E-09 km |dv|=6.89396735E-10 km/s
+SGP4 reference 28129 DeepSpace: n=13 time=[0,1440] min max |dr|=7.33037603E-09 km |dv|=6.58126087E-10 km/s
+SGP4 reference 28350 NearEarth: n=13 time=[0,1440] min max |dr|=6.3417336E-09 km |dv|=6.8528029E-10 km/s
+SGP4 reference 28623 DeepSpace: n=13 time=[0,1440] min max |dr|=6.15944691E-09 km |dv|=6.28410768E-10 km/s
+SGP4 reference 28626 DeepSpace: n=13 time=[0,1440] min max |dr|=7.00495874E-09 km |dv|=7.09329666E-10 km/s
+SGP4 reference 28872 NearEarth: n=11 time=[0,50] min max |dr|=7.31353026E-09 km |dv|=6.7058535E-10 km/s
+SGP4 reference 29141 NearEarth: n=22 time=[0,420] min max |dr|=6.67197446E-09 km |dv|=7.77585129E-10 km/s
+SGP4 reference 29238 NearEarth: n=13 time=[0,1440] min max |dr|=7.09077881E-09 km |dv|=7.70221987E-10 km/s
+SGP4 reference 88888 NearEarth: n=13 time=[0,1440] min max |dr|=6.39368903E-09 km |dv|=7.0830801E-10 km/s
+SGP4 reference 33333: rejected original checksum, excluded 5 reference states
+SGP4 reference 33334: rejected original checksum, excluded 1 reference states
+SGP4 reference 33335: rejected original checksum, excluded 73 reference states
+SGP4 reference 20413 DeepSpace: n=70 time=[0,1844340] min max |dr|=1.17944409E-07 km |dv|=7.61877531E-10 km/s
+SGP4 WGS72: 30 compared groups (9 near, 21 deep), 588 TEME states, 3 groups rejected; max |dr|=1.17944408604E-07 km |dv|=8.52868551398E-10 km/s
+SGP4 WGS84 Vanguard position reference: |dr|=2.03369197834E-12 km
+Ellipse E= -1.3100 rad  |dr|=4.232E-009 km  |dv|=2.293E-012 km/s  |dEnergy|=1.066E-014 km2/s2  |dh|=1.312E-011 km2/s
+Ellipse E=  0.0000 rad  |dr|=7.780E-009 km  |dv|=7.099E-012 km/s  |dEnergy|=7.105E-015 km2/s2  |dh|=3.638E-012 km2/s
+Ellipse E=  1.6300 rad  |dr|=2.291E-009 km  |dv|=1.074E-012 km/s  |dEnergy|=0.000E+000 km2/s2  |dh|=8.135E-012 km2/s
+Ellipse E=  3.1416 rad  |dr|=7.779E-009 km  |dv|=2.898E-012 km/s  |dEnergy|=0.000E+000 km2/s2  |dh|=1.091E-011 km2/s
+Ellipse E=  6.9832 rad  |dr|=3.020E-009 km  |dv|=2.257E-012 km/s  |dEnergy|=0.000E+000 km2/s2  |dh|=1.091E-011 km2/s
+NAIF CSPICE prop2b_c published half-period state (5 decimals)
+   x  reference=        -0.00000  actual=  8.2718061255302767E-25  |delta|=8.2718E-025 km
+   y  reference= -70710678.11865  actual=     -70710678.118654743  |delta|=4.7386E-006 km
+   z  reference= -70710678.11865  actual=     -70710678.118654758  |delta|=4.7535E-006 km
+  vx  reference=         0.00000  actual=   5.467197190602151E-18  |delta|=5.4672E-018 km/s
+  vy  reference=         0.04464  actual=    0.044643052955420509  |delta|=3.0530E-006 km/s
+  vz  reference=        -0.04464  actual=   -0.044643052955420502  |delta|=3.0530E-006 km/s
+PASS  replay and reverse-order parallel propagation for 24 objects (bitwise states)
+PASS  coverage endpoints, unsupported orbit, nonfinite inputs, numerical range, tolerance, iteration and Cartesian error limits
+All checks passed.

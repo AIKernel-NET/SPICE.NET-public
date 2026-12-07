@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SPICE.NET.Core/SPICE.NET.Core.csproj" />
+    <ProjectReference Include="../SPICE.NET.Cspice/SPICE.NET.Cspice.csproj" />
+    <ProjectReference Include="../SPICE.NET.Data/SPICE.NET.Data.csproj" />
+  </ItemGroup>
+</Project>

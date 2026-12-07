@@ -1,0 +1,29 @@
+{
+  "kind": "selected-fields-from-initial-meridian-only-run",
+  "phase": "Collected before enabling Geodesic dispatch",
+  "candidate": "Synthetic heliocentric planet-scale elliptic two-body propagation",
+  "engine": "Meridian",
+  "dispatch": "Direct",
+  "maxDegreeOfParallelism": 1,
+  "profile": "j2000-elliptic-bisection/1",
+  "initialProfileSha256": "B8B32A37DA83B0CBEEE6E74E1D82F6F451044E5A18F2B0ECD29F4A03B8BFDED6",
+  "initialAssetSetSha256": "89C559D069C69B2A11A17EFE049A87FA967FEEFDEA1BE94B08498019D309ABB2",
+  "initialManifestEncoding": "System.Text.Json compact default member naming, before the comparison runner standardized camelCase manifest hashing",
+  "gravityAssetSha256": "67E85EF5DD460CC91376991899953F29108F1AA2088BC6199F5A488526918567",
+  "timeGrid": {
+    "count": 257,
+    "startTdbSeconds": 0,
+    "endTdbSeconds": 31557600,
+    "sha256LittleEndianBinary64": "371A5D4799DD45B5B2D90C0459D1BEAECAF20E5A2EE6214C71748A97923BDF46"
+  },
+  "cpu": "Intel(R) Xeon(R) E-2174G CPU @ 3.80GHz",
+  "logicalProcessors": 8,
+  "os": "Microsoft Windows 10.0.26300",
+  "runtime": ".NET 10.0.15 X64",
+  "coreAssemblySha256": "F5A241186EF12D3D181D694DF8847AD16865E07CA549D06036F92C219B53782B",
+  "warmup": 1,
+  "repetitions": 3,
+  "timerFrequencyHz": 10000000,
+  "elapsedTicks": [7270, 13968, 11896],
+  "processGcAllocatedBytes": [59752, 59752, 59752]
+}

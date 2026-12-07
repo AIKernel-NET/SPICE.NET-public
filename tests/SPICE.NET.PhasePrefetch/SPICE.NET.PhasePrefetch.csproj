@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/SPICE.NET.Core/SPICE.NET.Core.csproj" Aliases="released" />
+    <Compile Include="../../src/SPICE.NET.Core/OrbitalBatchEngine.cs" Link="Core/OrbitalBatchEngine.cs" />
+    <Compile Include="../../src/SPICE.NET.Core/SpkBatch.cs" Link="Core/SpkBatch.cs" />
+    <Compile Include="../../src/SPICE.NET.Core/SpkNativeReception.cs" Link="Core/SpkNativeReception.cs" />
+    <Compile Include="../../src/SPICE.NET.Core/SpkDaf.cs" Link="Core/SpkDaf.cs" />
+    <Compile Include="../../src/SPICE.NET.Core/SpkKernel.cs" Link="Core/SpkKernel.cs" />
+    <Compile Include="../../src/SPICE.NET.Core/SpkInterpolation.cs" Link="Core/SpkInterpolation.cs" />
+    <Compile Include="../../src/SPICE.NET.Core/SpkModifiedDifferences.cs" Link="Core/SpkModifiedDifferences.cs" />
+    <Compile Include="../../src/SPICE.NET.Core/SpkAberration.cs" Link="Core/SpkAberration.cs" />
+    <Compile Include="../../src/SPICE.NET.Core/RotationGeometry.cs" Link="Core/RotationGeometry.cs" />
+    <Compile Include="../SPICE.NET.Validation/De440sWorkload.cs" Link="Validation/De440sWorkload.cs" />
+    <Compile Include="../SPICE.NET.Validation/OrbitalAgreement.cs" Link="Validation/OrbitalAgreement.cs" />
+    <Compile Include="../SPICE.NET.Validation/SpkChecks.cs" Link="Validation/SpkChecks.cs" />
+  </ItemGroup>
+</Project>

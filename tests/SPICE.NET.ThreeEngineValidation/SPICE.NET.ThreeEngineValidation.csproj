@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/SPICE.NET.Core/SPICE.NET.Core.csproj" />
+    <ProjectReference Include="../../src/SPICE.NET.Cspice/SPICE.NET.Cspice.csproj" />
+    <Compile Include="../SPICE.NET.Validation/De440sWorkload.cs" Link="De440sWorkload.cs" />
+    <Compile Include="../SPICE.NET.Validation/OrbitalAgreement.cs" Link="OrbitalAgreement.cs" />
+    <Compile Include="../SPICE.NET.SpkCandidate/FormalOracle.cs" Link="FormalOracle.cs" />
+  </ItemGroup>
+</Project>

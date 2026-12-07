@@ -1,0 +1,152 @@
+{
+  "schema": "spicenet.spk-candidate-b.formal-oracle.v1",
+  "passed": true,
+  "minimumRequiredDigits": 9,
+  "kernelSha256": "C1C7FEEAB882263FC493A9D5A5B2DDD71B54826CDF65D8D17A76126B260A49F2",
+  "oracleSha256": "73A1B781419F8C8B280BE1B24FBD32E309DCEF52421E876F65C664C8D1C1AF20",
+  "runnerSha256": "FF6E58A58C0C1EEC6AF225E504738A4B3ABAC28AF9071D3C0519FC6ECD55EE52",
+  "sources": {
+    "SPICE.NET.Core.dll": "792e5afcc43bfa8030e3c1272c941563137f874e8a93b03765e1e622cb6e2b62",
+    "SpkKernel.g.cs": "676a62392c0b921076b4f8c5174b9df50d20eb7d72c5cf21f053e228bb9ff0bd",
+    "SpkDaf.cs": "e589f112f35c2623ece9e2b1f76627961a991e4b0ec01f09c1634afd3ac7bdfc",
+    "Candidate.cs": "2ae26acdeb321059a005e574d589411afef2f6ab23e778dc86d60352d7131d0d",
+    "Program.cs": "f1d91393ef6a55c06b6e82a594e41e9e069b4a0f24fb8ba19e539fd0b6ce221b",
+    "FormalOracle.cs": "9a867268fcb32106a1472d67fbc0fd04570ca10a6896b3eb934a3b07bbc949ba",
+    "OrbitalAgreement.cs": "cb614c03e583a8a0d0c7773857c8267bb782dc8657328af0bd0a57364dda2ec6",
+    "canonicalMeridianSource": "75d278e7f84d328bee4053f9401b9acbe674a19fe45ddeea6d12feb041a4fcb2"
+  },
+  "epochs": 10000,
+  "rows": 20000,
+  "firstEt": 0,
+  "lastEt": 35996400,
+  "epochStepEtSeconds": 3600,
+  "orderedPairs": [
+    "301 relative to 399",
+    "399 relative to 301"
+  ],
+  "frame": "J2000",
+  "correction": "NONE",
+  "encoding": "Row-major little-endian binary64: x,y,z in km then vx,vy,vz in km/s",
+  "meridian": {
+    "stateSha256": "764C25B876CED40DBEC8F64102280C6E0EC4293F8F302E9C9F33343CC0FDF5E6",
+    "precision": {
+      "components": 120000,
+      "minimumDigits": 12,
+      "p01Digits": 15,
+      "medianDigits": 16,
+      "histogramZeroThroughSeventeen": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        92,
+        994,
+        53892,
+        19086,
+        45928
+      ],
+      "meetsMinimumNine": true,
+      "meetsTargetTwelve": true
+    },
+    "worstDigits": {
+      "row": 530,
+      "target": 301,
+      "observer": 399,
+      "et": 954000,
+      "component": "vx",
+      "oracle": -1.4379853101481836E-05,
+      "computed": -1.4379853101490501E-05,
+      "absoluteError": 8.665147050411492E-18
+    },
+    "maximumPositionComponentErrorKm": {
+      "row": 950,
+      "target": 301,
+      "observer": 399,
+      "et": 1710000,
+      "component": "y",
+      "oracle": 281678.7829671913,
+      "computed": 281678.78296719154,
+      "absoluteError": 2.3283064365386963E-10
+    },
+    "maximumVelocityComponentErrorKmPerSecond": {
+      "row": 882,
+      "target": 301,
+      "observer": 399,
+      "et": 1587600,
+      "component": "vx",
+      "oracle": -1.0729467916183206,
+      "computed": -1.0729467916183213,
+      "absoluteError": 6.661338147750939E-16
+    }
+  },
+  "candidateB": {
+    "stateSha256": "7BB3BAC3DE4BD70A0B9ED6BBE712C8C0F94F4FAB4671BA41B083BD3D9F220DEC",
+    "precision": {
+      "components": 120000,
+      "minimumDigits": 12,
+      "p01Digits": 15,
+      "medianDigits": 17,
+      "histogramZeroThroughSeventeen": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        92,
+        862,
+        24028,
+        9210,
+        85800
+      ],
+      "meetsMinimumNine": true,
+      "meetsTargetTwelve": true
+    },
+    "worstDigits": {
+      "row": 530,
+      "target": 301,
+      "observer": 399,
+      "et": 954000,
+      "component": "vx",
+      "oracle": -1.4379853101481836E-05,
+      "computed": -1.4379853101490501E-05,
+      "absoluteError": 8.665147050411492E-18
+    },
+    "maximumPositionComponentErrorKm": {
+      "row": 6918,
+      "target": 301,
+      "observer": 399,
+      "et": 12452400,
+      "component": "y",
+      "oracle": -266329.7642315873,
+      "computed": -266329.7642315874,
+      "absoluteError": 1.1641532182693481E-10
+    },
+    "maximumVelocityComponentErrorKmPerSecond": {
+      "row": 854,
+      "target": 301,
+      "observer": 399,
+      "et": 1537200,
+      "component": "vx",
+      "oracle": -1.0891103775767923,
+      "computed": -1.0891103775767919,
+      "absoluteError": 4.440892098500626E-16
+    }
+  }
+}

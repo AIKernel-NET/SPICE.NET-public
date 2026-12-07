@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseAppHost>false</UseAppHost>
+    <Description>Optional adapter for geometric SPK states and two-body propagation using a user-supplied NAIF CSPICE N0067 shared library through its C ABI. Native binaries and kernels are supplied separately.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SPICE.NET.Core/SPICE.NET.Core.csproj" />
+  </ItemGroup>
+</Project>

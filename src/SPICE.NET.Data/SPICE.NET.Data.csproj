@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Versioned data assets for SPICE.NET.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="SPICE.NET.Cli" />
+    <InternalsVisibleTo Include="SPICE.NET.Validation" />
+    <ProjectReference Include="../SPICE.NET.Core/SPICE.NET.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,1088 @@
+{
+  "success": [
+    {
+      "name": "v1-tdt-forward",
+      "record": {
+        "schemaVersion": 1,
+        "algorithmVersion": "meridian-sclk-type1/1",
+        "database": {
+          "schemaVersion": 1,
+          "registration": {
+            "schemaVersion": 1,
+            "manifest": {
+              "id": "archive",
+              "version": "1",
+              "members": [
+                {
+                  "role": "clock",
+                  "pin": {
+                    "id": "clock",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/clock",
+                    "sha256": "0352450E6782BF38999C6CDFFE39D55A871D718DCEFC156EE4A5B78D849ECB58"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "mk",
+                  "pin": {
+                    "id": "mk",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/mk",
+                    "sha256": "B68CC5240D7A8C6340261D60A51C9ADF5B760F5E5F169759EF93718E2F73072E"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "pck",
+                  "pin": {
+                    "id": "pck",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/pck",
+                    "sha256": "49D1F6925A48CF66FD803A600E22B04FCBE59A51FD6C4E18248C3CE4B91C8BF3"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "regular",
+                  "pin": {
+                    "id": "regular",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/regular",
+                    "sha256": "74328D1AAD1817443F864150C54A07B27F6AE19032068FE905270E6625D41175"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                }
+              ]
+            },
+            "registeredUtc": "2026-12-06T16:36:06.9004585+00:00",
+            "assets": [
+              {
+                "pin": {
+                  "id": "clock",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/clock",
+                  "sha256": "0352450E6782BF38999C6CDFFE39D55A871D718DCEFC156EE4A5B78D849ECB58"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 407
+              },
+              {
+                "pin": {
+                  "id": "mk",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/mk",
+                  "sha256": "B68CC5240D7A8C6340261D60A51C9ADF5B760F5E5F169759EF93718E2F73072E"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 53
+              },
+              {
+                "pin": {
+                  "id": "pck",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/pck",
+                  "sha256": "49D1F6925A48CF66FD803A600E22B04FCBE59A51FD6C4E18248C3CE4B91C8BF3"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 38
+              },
+              {
+                "pin": {
+                  "id": "regular",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/regular",
+                  "sha256": "74328D1AAD1817443F864150C54A07B27F6AE19032068FE905270E6625D41175"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 42
+              }
+            ],
+            "setSha256": "4C7D65BA6AC8006E8016441B267402877CCA0515F36A658AE396DCAE8C8B98C2",
+            "eventSha256": "59C15610AD2765BAA5BEA3E0D69A31AFB811B990895B82C6C5712D1F316DC09B"
+          },
+          "targetUtc": "2000-01-01T12:00:00+00:00",
+          "payloads": [
+            "S1BML1NDTEsKXGJlZ2luZGF0YQpTQ0xLX0RBVEFfVFlQRV80MiA9IDEKU0NMSzAxX1RJTUVfU1lTVEVNXzQyID0gMQpTQ0xLMDFfTl9GSUVMRFNfNDIgPSAyClNDTEswMV9NT0RVTElfNDIgPSAoMTAwMCAxMCkKU0NMSzAxX09GRlNFVFNfNDIgPSAoMCAxKQpTQ0xLMDFfT1VUUFVUX0RFTElNXzQyID0gMgpTQ0xLX1BBUlRJVElPTl9TVEFSVF80MiA9ICgxMCAyMCkKU0NMS19QQVJUSVRJT05fRU5EXzQyID0gKDI5IDQ5KQpTQ0xLMDFfQ09FRkZJQ0lFTlRTXzQyID0gKDAgMTAwIDIgMjAgMTA0IDIpClNDTEswMV9USU1FX1NZU1RFTV80Mj0yClNDTEswMV9DT0VGRklDSUVOVFNfNDI9KDAgLTEgMikKREVMVEVUL0s9LjAwMTY1NwpERUxURVQvRUI9LjAxNjcxCkRFTFRFVC9NPSg2LjIzOTk5NiAxLjk5MDk2ODcxRC03KQo=",
+            "S1BML01LClxiZWdpbmRhdGEKSUdOT1JFRD0xNwpLRVJORUxTX1RPX0xPQUQ9KCdwY2snKQo=",
+            "S1BML1BDSwpcYmVnaW5kYXRhCkJPRFkzOTlfUE09KDEgMiAzKQo=",
+            "S1BML0ZLClxiZWdpbmRhdGEKS0VSTkVMU19UT19MT0FEPSgncGNrJykK"
+          ],
+          "outputSha256": "7BD827C4556C082BC6435494D8E15243C824A58CB935378421F20B01175EB67C"
+        },
+        "selection": {
+          "roles": [
+            "clock"
+          ],
+          "metaKernelRole": null
+        },
+        "resolvedMembers": [
+          {
+            "role": "clock",
+            "pin": {
+              "id": "clock",
+              "version": "1",
+              "source": "https://fixtures.invalid/clock",
+              "sha256": "0352450E6782BF38999C6CDFFE39D55A871D718DCEFC156EE4A5B78D849ECB58"
+            }
+          }
+        ],
+        "query": {
+          "operation": "TicksToEt",
+          "name": null,
+          "body": null,
+          "spacecraft": -42,
+          "number": 5,
+          "reading": null
+        },
+        "expectedSha256": "D7497DCBAFECC0EF823B1419D8508EE5F56A96A6F2E9B38F06F8B095A667B6CE"
+      },
+      "output": {
+        "numbers": [
+          -7.273677621567873e-05
+        ],
+        "strings": [],
+        "isNumeric": true
+      }
+    },
+    {
+      "name": "v1-tdt-reverse",
+      "record": {
+        "schemaVersion": 1,
+        "algorithmVersion": "meridian-sclk-type1/1",
+        "database": {
+          "schemaVersion": 1,
+          "registration": {
+            "schemaVersion": 1,
+            "manifest": {
+              "id": "archive",
+              "version": "1",
+              "members": [
+                {
+                  "role": "clock",
+                  "pin": {
+                    "id": "clock",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/clock",
+                    "sha256": "0352450E6782BF38999C6CDFFE39D55A871D718DCEFC156EE4A5B78D849ECB58"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "mk",
+                  "pin": {
+                    "id": "mk",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/mk",
+                    "sha256": "B68CC5240D7A8C6340261D60A51C9ADF5B760F5E5F169759EF93718E2F73072E"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "pck",
+                  "pin": {
+                    "id": "pck",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/pck",
+                    "sha256": "49D1F6925A48CF66FD803A600E22B04FCBE59A51FD6C4E18248C3CE4B91C8BF3"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "regular",
+                  "pin": {
+                    "id": "regular",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/regular",
+                    "sha256": "74328D1AAD1817443F864150C54A07B27F6AE19032068FE905270E6625D41175"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                }
+              ]
+            },
+            "registeredUtc": "2026-12-06T16:36:06.9004585+00:00",
+            "assets": [
+              {
+                "pin": {
+                  "id": "clock",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/clock",
+                  "sha256": "0352450E6782BF38999C6CDFFE39D55A871D718DCEFC156EE4A5B78D849ECB58"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 407
+              },
+              {
+                "pin": {
+                  "id": "mk",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/mk",
+                  "sha256": "B68CC5240D7A8C6340261D60A51C9ADF5B760F5E5F169759EF93718E2F73072E"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 53
+              },
+              {
+                "pin": {
+                  "id": "pck",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/pck",
+                  "sha256": "49D1F6925A48CF66FD803A600E22B04FCBE59A51FD6C4E18248C3CE4B91C8BF3"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 38
+              },
+              {
+                "pin": {
+                  "id": "regular",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/regular",
+                  "sha256": "74328D1AAD1817443F864150C54A07B27F6AE19032068FE905270E6625D41175"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 42
+              }
+            ],
+            "setSha256": "4C7D65BA6AC8006E8016441B267402877CCA0515F36A658AE396DCAE8C8B98C2",
+            "eventSha256": "59C15610AD2765BAA5BEA3E0D69A31AFB811B990895B82C6C5712D1F316DC09B"
+          },
+          "targetUtc": "2000-01-01T12:00:00+00:00",
+          "payloads": [
+            "S1BML1NDTEsKXGJlZ2luZGF0YQpTQ0xLX0RBVEFfVFlQRV80MiA9IDEKU0NMSzAxX1RJTUVfU1lTVEVNXzQyID0gMQpTQ0xLMDFfTl9GSUVMRFNfNDIgPSAyClNDTEswMV9NT0RVTElfNDIgPSAoMTAwMCAxMCkKU0NMSzAxX09GRlNFVFNfNDIgPSAoMCAxKQpTQ0xLMDFfT1VUUFVUX0RFTElNXzQyID0gMgpTQ0xLX1BBUlRJVElPTl9TVEFSVF80MiA9ICgxMCAyMCkKU0NMS19QQVJUSVRJT05fRU5EXzQyID0gKDI5IDQ5KQpTQ0xLMDFfQ09FRkZJQ0lFTlRTXzQyID0gKDAgMTAwIDIgMjAgMTA0IDIpClNDTEswMV9USU1FX1NZU1RFTV80Mj0yClNDTEswMV9DT0VGRklDSUVOVFNfNDI9KDAgLTEgMikKREVMVEVUL0s9LjAwMTY1NwpERUxURVQvRUI9LjAxNjcxCkRFTFRFVC9NPSg2LjIzOTk5NiAxLjk5MDk2ODcxRC03KQo=",
+            "S1BML01LClxiZWdpbmRhdGEKSUdOT1JFRD0xNwpLRVJORUxTX1RPX0xPQUQ9KCdwY2snKQo=",
+            "S1BML1BDSwpcYmVnaW5kYXRhCkJPRFkzOTlfUE09KDEgMiAzKQo=",
+            "S1BML0ZLClxiZWdpbmRhdGEKS0VSTkVMU19UT19MT0FEPSgncGNrJykK"
+          ],
+          "outputSha256": "7BD827C4556C082BC6435494D8E15243C824A58CB935378421F20B01175EB67C"
+        },
+        "selection": {
+          "roles": [
+            "clock"
+          ],
+          "metaKernelRole": null
+        },
+        "resolvedMembers": [
+          {
+            "role": "clock",
+            "pin": {
+              "id": "clock",
+              "version": "1",
+              "source": "https://fixtures.invalid/clock",
+              "sha256": "0352450E6782BF38999C6CDFFE39D55A871D718DCEFC156EE4A5B78D849ECB58"
+            }
+          }
+        ],
+        "query": {
+          "operation": "EtToTicks",
+          "name": null,
+          "body": null,
+          "spacecraft": -42,
+          "number": -7.273677619130569e-05,
+          "reading": null
+        },
+        "expectedSha256": "3657C11AF2EB6E17F2BB338DABE9A3ED1F328BAD8ACFE031626E200E2CA863EF"
+      },
+      "output": {
+        "numbers": [
+          5.000000000000122
+        ],
+        "strings": [],
+        "isNumeric": true
+      }
+    },
+    {
+      "name": "v1-mk-pck",
+      "record": {
+        "schemaVersion": 1,
+        "algorithmVersion": "meridian-text-pck/1",
+        "database": {
+          "schemaVersion": 1,
+          "registration": {
+            "schemaVersion": 1,
+            "manifest": {
+              "id": "archive",
+              "version": "1",
+              "members": [
+                {
+                  "role": "clock",
+                  "pin": {
+                    "id": "clock",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/clock",
+                    "sha256": "0352450E6782BF38999C6CDFFE39D55A871D718DCEFC156EE4A5B78D849ECB58"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "mk",
+                  "pin": {
+                    "id": "mk",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/mk",
+                    "sha256": "B68CC5240D7A8C6340261D60A51C9ADF5B760F5E5F169759EF93718E2F73072E"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "pck",
+                  "pin": {
+                    "id": "pck",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/pck",
+                    "sha256": "49D1F6925A48CF66FD803A600E22B04FCBE59A51FD6C4E18248C3CE4B91C8BF3"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "regular",
+                  "pin": {
+                    "id": "regular",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/regular",
+                    "sha256": "74328D1AAD1817443F864150C54A07B27F6AE19032068FE905270E6625D41175"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                }
+              ]
+            },
+            "registeredUtc": "2026-12-06T16:36:06.9004585+00:00",
+            "assets": [
+              {
+                "pin": {
+                  "id": "clock",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/clock",
+                  "sha256": "0352450E6782BF38999C6CDFFE39D55A871D718DCEFC156EE4A5B78D849ECB58"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 407
+              },
+              {
+                "pin": {
+                  "id": "mk",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/mk",
+                  "sha256": "B68CC5240D7A8C6340261D60A51C9ADF5B760F5E5F169759EF93718E2F73072E"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 53
+              },
+              {
+                "pin": {
+                  "id": "pck",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/pck",
+                  "sha256": "49D1F6925A48CF66FD803A600E22B04FCBE59A51FD6C4E18248C3CE4B91C8BF3"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 38
+              },
+              {
+                "pin": {
+                  "id": "regular",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/regular",
+                  "sha256": "74328D1AAD1817443F864150C54A07B27F6AE19032068FE905270E6625D41175"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 42
+              }
+            ],
+            "setSha256": "4C7D65BA6AC8006E8016441B267402877CCA0515F36A658AE396DCAE8C8B98C2",
+            "eventSha256": "59C15610AD2765BAA5BEA3E0D69A31AFB811B990895B82C6C5712D1F316DC09B"
+          },
+          "targetUtc": "2000-01-01T12:00:00+00:00",
+          "payloads": [
+            "S1BML1NDTEsKXGJlZ2luZGF0YQpTQ0xLX0RBVEFfVFlQRV80MiA9IDEKU0NMSzAxX1RJTUVfU1lTVEVNXzQyID0gMQpTQ0xLMDFfTl9GSUVMRFNfNDIgPSAyClNDTEswMV9NT0RVTElfNDIgPSAoMTAwMCAxMCkKU0NMSzAxX09GRlNFVFNfNDIgPSAoMCAxKQpTQ0xLMDFfT1VUUFVUX0RFTElNXzQyID0gMgpTQ0xLX1BBUlRJVElPTl9TVEFSVF80MiA9ICgxMCAyMCkKU0NMS19QQVJUSVRJT05fRU5EXzQyID0gKDI5IDQ5KQpTQ0xLMDFfQ09FRkZJQ0lFTlRTXzQyID0gKDAgMTAwIDIgMjAgMTA0IDIpClNDTEswMV9USU1FX1NZU1RFTV80Mj0yClNDTEswMV9DT0VGRklDSUVOVFNfNDI9KDAgLTEgMikKREVMVEVUL0s9LjAwMTY1NwpERUxURVQvRUI9LjAxNjcxCkRFTFRFVC9NPSg2LjIzOTk5NiAxLjk5MDk2ODcxRC03KQo=",
+            "S1BML01LClxiZWdpbmRhdGEKSUdOT1JFRD0xNwpLRVJORUxTX1RPX0xPQUQ9KCdwY2snKQo=",
+            "S1BML1BDSwpcYmVnaW5kYXRhCkJPRFkzOTlfUE09KDEgMiAzKQo=",
+            "S1BML0ZLClxiZWdpbmRhdGEKS0VSTkVMU19UT19MT0FEPSgncGNrJykK"
+          ],
+          "outputSha256": "7BD827C4556C082BC6435494D8E15243C824A58CB935378421F20B01175EB67C"
+        },
+        "selection": {
+          "roles": null,
+          "metaKernelRole": "mk"
+        },
+        "resolvedMembers": [
+          {
+            "role": "pck",
+            "pin": {
+              "id": "pck",
+              "version": "1",
+              "source": "https://fixtures.invalid/pck",
+              "sha256": "49D1F6925A48CF66FD803A600E22B04FCBE59A51FD6C4E18248C3CE4B91C8BF3"
+            }
+          }
+        ],
+        "query": {
+          "operation": "PrimeMeridian",
+          "name": null,
+          "body": 399,
+          "spacecraft": null,
+          "number": null,
+          "reading": null
+        },
+        "expectedSha256": "315DF69A023124088D8941D03D507393C6BE12F8EBD5393BD490EC8DBC8F55C5"
+      },
+      "output": {
+        "numbers": [
+          1,
+          2,
+          3
+        ],
+        "strings": [],
+        "isNumeric": true
+      }
+    },
+    {
+      "name": "v1-control",
+      "record": {
+        "schemaVersion": 1,
+        "algorithmVersion": "meridian-text-pool/1",
+        "database": {
+          "schemaVersion": 1,
+          "registration": {
+            "schemaVersion": 1,
+            "manifest": {
+              "id": "archive",
+              "version": "1",
+              "members": [
+                {
+                  "role": "clock",
+                  "pin": {
+                    "id": "clock",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/clock",
+                    "sha256": "0352450E6782BF38999C6CDFFE39D55A871D718DCEFC156EE4A5B78D849ECB58"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "mk",
+                  "pin": {
+                    "id": "mk",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/mk",
+                    "sha256": "B68CC5240D7A8C6340261D60A51C9ADF5B760F5E5F169759EF93718E2F73072E"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "pck",
+                  "pin": {
+                    "id": "pck",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/pck",
+                    "sha256": "49D1F6925A48CF66FD803A600E22B04FCBE59A51FD6C4E18248C3CE4B91C8BF3"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "regular",
+                  "pin": {
+                    "id": "regular",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/regular",
+                    "sha256": "74328D1AAD1817443F864150C54A07B27F6AE19032068FE905270E6625D41175"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                }
+              ]
+            },
+            "registeredUtc": "2026-12-06T16:36:06.9004585+00:00",
+            "assets": [
+              {
+                "pin": {
+                  "id": "clock",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/clock",
+                  "sha256": "0352450E6782BF38999C6CDFFE39D55A871D718DCEFC156EE4A5B78D849ECB58"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 407
+              },
+              {
+                "pin": {
+                  "id": "mk",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/mk",
+                  "sha256": "B68CC5240D7A8C6340261D60A51C9ADF5B760F5E5F169759EF93718E2F73072E"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 53
+              },
+              {
+                "pin": {
+                  "id": "pck",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/pck",
+                  "sha256": "49D1F6925A48CF66FD803A600E22B04FCBE59A51FD6C4E18248C3CE4B91C8BF3"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 38
+              },
+              {
+                "pin": {
+                  "id": "regular",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/regular",
+                  "sha256": "74328D1AAD1817443F864150C54A07B27F6AE19032068FE905270E6625D41175"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 42
+              }
+            ],
+            "setSha256": "4C7D65BA6AC8006E8016441B267402877CCA0515F36A658AE396DCAE8C8B98C2",
+            "eventSha256": "59C15610AD2765BAA5BEA3E0D69A31AFB811B990895B82C6C5712D1F316DC09B"
+          },
+          "targetUtc": "2000-01-01T12:00:00+00:00",
+          "payloads": [
+            "S1BML1NDTEsKXGJlZ2luZGF0YQpTQ0xLX0RBVEFfVFlQRV80MiA9IDEKU0NMSzAxX1RJTUVfU1lTVEVNXzQyID0gMQpTQ0xLMDFfTl9GSUVMRFNfNDIgPSAyClNDTEswMV9NT0RVTElfNDIgPSAoMTAwMCAxMCkKU0NMSzAxX09GRlNFVFNfNDIgPSAoMCAxKQpTQ0xLMDFfT1VUUFVUX0RFTElNXzQyID0gMgpTQ0xLX1BBUlRJVElPTl9TVEFSVF80MiA9ICgxMCAyMCkKU0NMS19QQVJUSVRJT05fRU5EXzQyID0gKDI5IDQ5KQpTQ0xLMDFfQ09FRkZJQ0lFTlRTXzQyID0gKDAgMTAwIDIgMjAgMTA0IDIpClNDTEswMV9USU1FX1NZU1RFTV80Mj0yClNDTEswMV9DT0VGRklDSUVOVFNfNDI9KDAgLTEgMikKREVMVEVUL0s9LjAwMTY1NwpERUxURVQvRUI9LjAxNjcxCkRFTFRFVC9NPSg2LjIzOTk5NiAxLjk5MDk2ODcxRC03KQo=",
+            "S1BML01LClxiZWdpbmRhdGEKSUdOT1JFRD0xNwpLRVJORUxTX1RPX0xPQUQ9KCdwY2snKQo=",
+            "S1BML1BDSwpcYmVnaW5kYXRhCkJPRFkzOTlfUE09KDEgMiAzKQo=",
+            "S1BML0ZLClxiZWdpbmRhdGEKS0VSTkVMU19UT19MT0FEPSgncGNrJykK"
+          ],
+          "outputSha256": "7BD827C4556C082BC6435494D8E15243C824A58CB935378421F20B01175EB67C"
+        },
+        "selection": {
+          "roles": [
+            "regular"
+          ],
+          "metaKernelRole": null
+        },
+        "resolvedMembers": [
+          {
+            "role": "regular",
+            "pin": {
+              "id": "regular",
+              "version": "1",
+              "source": "https://fixtures.invalid/regular",
+              "sha256": "74328D1AAD1817443F864150C54A07B27F6AE19032068FE905270E6625D41175"
+            }
+          }
+        ],
+        "query": {
+          "operation": "Variable",
+          "name": "KERNELS_TO_LOAD",
+          "body": null,
+          "spacecraft": null,
+          "number": null,
+          "reading": null
+        },
+        "expectedSha256": "0EFCDE1DCBCABB9F7540ED5B38A6CC0AB1713070D7D5598BDF1DBC794A5A3EE7"
+      },
+      "output": {
+        "numbers": [],
+        "strings": [
+          "pck"
+        ],
+        "isNumeric": false
+      }
+    },
+    {
+      "name": "v1-three-PoleRa",
+      "record": {
+        "schemaVersion": 1,
+        "algorithmVersion": "meridian-text-pck/1",
+        "database": {
+          "schemaVersion": 1,
+          "registration": {
+            "schemaVersion": 1,
+            "manifest": {
+              "id": "historical",
+              "version": "1",
+              "members": [
+                {
+                  "role": "pck",
+                  "pin": {
+                    "id": "pck",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/pck",
+                    "sha256": "7326CDBFB90DF0CDE3B386880EBAE8BDA10731084B7F442B30489DA81B08A1B6"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                }
+              ]
+            },
+            "registeredUtc": "2026-12-06T16:56:34.4731906+00:00",
+            "assets": [
+              {
+                "pin": {
+                  "id": "pck",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/pck",
+                  "sha256": "7326CDBFB90DF0CDE3B386880EBAE8BDA10731084B7F442B30489DA81B08A1B6"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 136
+              }
+            ],
+            "setSha256": "CEBBDDCFA7DA3AA100E264C40B61CF7BC5126209C4258E52D6FAB8447A7B9C4E",
+            "eventSha256": "A7F1F27D2D18782C96165C0AC204A2BE0190DF281FC0D91C246A64CECAE0287C"
+          },
+          "targetUtc": "2000-01-01T12:00:00+00:00",
+          "payloads": [
+            "S1BML1BDSwpcYmVnaW5kYXRhCkJPRFkyX1BPTEVfUkE9KDEgMikKQk9EWTJfUE09KDEgMikKQk9EWTNfUE9MRV9SQT0oMSAyIDMpCkJPRFkzX1BNPSgxIDIgMykKQk9EWTRfUE9MRV9SQT0oMSAyIDMgNCkKQk9EWTRfUE09KDEgMiAzIDQpCg=="
+          ],
+          "outputSha256": "80BF18A33D445DF04A4AD06D635E4BCA7B874F9CA9E07FE6DD98BC69106E8E5C"
+        },
+        "selection": {
+          "roles": [
+            "pck"
+          ],
+          "metaKernelRole": null
+        },
+        "resolvedMembers": [
+          {
+            "role": "pck",
+            "pin": {
+              "id": "pck",
+              "version": "1",
+              "source": "https://fixtures.invalid/pck",
+              "sha256": "7326CDBFB90DF0CDE3B386880EBAE8BDA10731084B7F442B30489DA81B08A1B6"
+            }
+          }
+        ],
+        "query": {
+          "operation": "PoleRa",
+          "name": null,
+          "body": 3,
+          "spacecraft": null,
+          "number": null,
+          "reading": null
+        },
+        "expectedSha256": "6AB53F0799F11FCDA32ADA4850EDCFF6C0E6299F400F5D1DFE8BFAB7D9F2A145"
+      },
+      "output": {
+        "numbers": [
+          1,
+          2,
+          3
+        ],
+        "strings": [],
+        "isNumeric": true
+      }
+    },
+    {
+      "name": "v1-three-PrimeMeridian",
+      "record": {
+        "schemaVersion": 1,
+        "algorithmVersion": "meridian-text-pck/1",
+        "database": {
+          "schemaVersion": 1,
+          "registration": {
+            "schemaVersion": 1,
+            "manifest": {
+              "id": "historical",
+              "version": "1",
+              "members": [
+                {
+                  "role": "pck",
+                  "pin": {
+                    "id": "pck",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/pck",
+                    "sha256": "7326CDBFB90DF0CDE3B386880EBAE8BDA10731084B7F442B30489DA81B08A1B6"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                }
+              ]
+            },
+            "registeredUtc": "2026-12-06T16:56:34.4731906+00:00",
+            "assets": [
+              {
+                "pin": {
+                  "id": "pck",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/pck",
+                  "sha256": "7326CDBFB90DF0CDE3B386880EBAE8BDA10731084B7F442B30489DA81B08A1B6"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 136
+              }
+            ],
+            "setSha256": "CEBBDDCFA7DA3AA100E264C40B61CF7BC5126209C4258E52D6FAB8447A7B9C4E",
+            "eventSha256": "A7F1F27D2D18782C96165C0AC204A2BE0190DF281FC0D91C246A64CECAE0287C"
+          },
+          "targetUtc": "2000-01-01T12:00:00+00:00",
+          "payloads": [
+            "S1BML1BDSwpcYmVnaW5kYXRhCkJPRFkyX1BPTEVfUkE9KDEgMikKQk9EWTJfUE09KDEgMikKQk9EWTNfUE9MRV9SQT0oMSAyIDMpCkJPRFkzX1BNPSgxIDIgMykKQk9EWTRfUE9MRV9SQT0oMSAyIDMgNCkKQk9EWTRfUE09KDEgMiAzIDQpCg=="
+          ],
+          "outputSha256": "80BF18A33D445DF04A4AD06D635E4BCA7B874F9CA9E07FE6DD98BC69106E8E5C"
+        },
+        "selection": {
+          "roles": [
+            "pck"
+          ],
+          "metaKernelRole": null
+        },
+        "resolvedMembers": [
+          {
+            "role": "pck",
+            "pin": {
+              "id": "pck",
+              "version": "1",
+              "source": "https://fixtures.invalid/pck",
+              "sha256": "7326CDBFB90DF0CDE3B386880EBAE8BDA10731084B7F442B30489DA81B08A1B6"
+            }
+          }
+        ],
+        "query": {
+          "operation": "PrimeMeridian",
+          "name": null,
+          "body": 3,
+          "spacecraft": null,
+          "number": null,
+          "reading": null
+        },
+        "expectedSha256": "90F1637D1F0BE0495ACA5E9426AB1AD1ACF9D1831310BFC11F2913D64EB0F1DC"
+      },
+      "output": {
+        "numbers": [
+          1,
+          2,
+          3
+        ],
+        "strings": [],
+        "isNumeric": true
+      }
+    },
+    {
+      "name": "v2-header-direct",
+      "record": {
+        "schemaVersion": 2,
+        "algorithmVersion": "meridian-text-pool/2",
+        "database": {
+          "schemaVersion": 1,
+          "registration": {
+            "schemaVersion": 1,
+            "manifest": {
+              "id": "historical",
+              "version": "1",
+              "members": [
+                {
+                  "role": "data",
+                  "pin": {
+                    "id": "data",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/data",
+                    "sha256": "C5778C437D016C8A03FAE8AA9A723B1251C4B592C9B6009882A47EA5DB6786AA"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "odd",
+                  "pin": {
+                    "id": "odd",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/odd",
+                    "sha256": "D6E2951AA12D2D7E986DC07D6AB81843A339AD8BEF2BAA4D4F75BA0128F54CFB"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "outer",
+                  "pin": {
+                    "id": "outer",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/outer",
+                    "sha256": "F819EEA6C0300B8FD3638CE67C925528E96E5F7054619202037618DAC09E3FB0"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                }
+              ]
+            },
+            "registeredUtc": "2026-12-06T16:56:37.655526+00:00",
+            "assets": [
+              {
+                "pin": {
+                  "id": "data",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/data",
+                  "sha256": "C5778C437D016C8A03FAE8AA9A723B1251C4B592C9B6009882A47EA5DB6786AA"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 23
+              },
+              {
+                "pin": {
+                  "id": "odd",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/odd",
+                  "sha256": "D6E2951AA12D2D7E986DC07D6AB81843A339AD8BEF2BAA4D4F75BA0128F54CFB"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 44
+              },
+              {
+                "pin": {
+                  "id": "outer",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/outer",
+                  "sha256": "F819EEA6C0300B8FD3638CE67C925528E96E5F7054619202037618DAC09E3FB0"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 42
+              }
+            ],
+            "setSha256": "8C1C20650EDF353D24D6B1A007E59FEC621F8B29E49EFB0CBFB73BD293DBE6F1",
+            "eventSha256": "2832B015AFC33821C4EA0F8B1C233F201D95003AC319DF382FBD0B003D406954"
+          },
+          "targetUtc": "2000-01-01T12:00:00+00:00",
+          "payloads": [
+            "S1BML0ZLClxiZWdpbmRhdGEKWD00Mgo=",
+            "S1BML01LoApcYmVnaW5kYXRhCktFUk5FTFNfVE9fTE9BRD0oJ2RhdGEnKQo=",
+            "S1BML01LClxiZWdpbmRhdGEKS0VSTkVMU19UT19MT0FEPSgnb2RkJykK"
+          ],
+          "outputSha256": "806B4F0287FC13FF71B484C202C1EFB824268D144535C48BAC4DB044B5513989"
+        },
+        "selection": {
+          "roles": [
+            "odd"
+          ],
+          "metaKernelRole": null
+        },
+        "resolvedMembers": [
+          {
+            "role": "odd",
+            "pin": {
+              "id": "odd",
+              "version": "1",
+              "source": "https://fixtures.invalid/odd",
+              "sha256": "D6E2951AA12D2D7E986DC07D6AB81843A339AD8BEF2BAA4D4F75BA0128F54CFB"
+            }
+          }
+        ],
+        "query": {
+          "operation": "Variable",
+          "name": "KERNELS_TO_LOAD",
+          "body": null,
+          "spacecraft": null,
+          "number": null,
+          "reading": null
+        },
+        "expectedSha256": "11CFF960EF498199332823742B2B33C239F1CAAC81B44B7B00C310D14A14F706",
+        "limits": {
+          "perAssetBytes": 4096,
+          "orderedBytes": 67108864
+        }
+      },
+      "output": {
+        "numbers": [],
+        "strings": [
+          "data"
+        ],
+        "isNumeric": false
+      }
+    },
+    {
+      "name": "v2-header-indirect",
+      "record": {
+        "schemaVersion": 2,
+        "algorithmVersion": "meridian-text-pool/2",
+        "database": {
+          "schemaVersion": 1,
+          "registration": {
+            "schemaVersion": 1,
+            "manifest": {
+              "id": "historical",
+              "version": "1",
+              "members": [
+                {
+                  "role": "data",
+                  "pin": {
+                    "id": "data",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/data",
+                    "sha256": "C5778C437D016C8A03FAE8AA9A723B1251C4B592C9B6009882A47EA5DB6786AA"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "odd",
+                  "pin": {
+                    "id": "odd",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/odd",
+                    "sha256": "D6E2951AA12D2D7E986DC07D6AB81843A339AD8BEF2BAA4D4F75BA0128F54CFB"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                },
+                {
+                  "role": "outer",
+                  "pin": {
+                    "id": "outer",
+                    "version": "1",
+                    "source": "https://fixtures.invalid/outer",
+                    "sha256": "F819EEA6C0300B8FD3638CE67C925528E96E5F7054619202037618DAC09E3FB0"
+                  },
+                  "validFromUtc": "1990-01-01T00:00:00+00:00",
+                  "validThroughUtc": "2030-01-01T00:00:00+00:00"
+                }
+              ]
+            },
+            "registeredUtc": "2026-12-06T16:56:37.655526+00:00",
+            "assets": [
+              {
+                "pin": {
+                  "id": "data",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/data",
+                  "sha256": "C5778C437D016C8A03FAE8AA9A723B1251C4B592C9B6009882A47EA5DB6786AA"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 23
+              },
+              {
+                "pin": {
+                  "id": "odd",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/odd",
+                  "sha256": "D6E2951AA12D2D7E986DC07D6AB81843A339AD8BEF2BAA4D4F75BA0128F54CFB"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 44
+              },
+              {
+                "pin": {
+                  "id": "outer",
+                  "version": "1",
+                  "source": "https://fixtures.invalid/outer",
+                  "sha256": "F819EEA6C0300B8FD3638CE67C925528E96E5F7054619202037618DAC09E3FB0"
+                },
+                "acquiredUtc": "2020-01-01T00:00:00+00:00",
+                "length": 42
+              }
+            ],
+            "setSha256": "8C1C20650EDF353D24D6B1A007E59FEC621F8B29E49EFB0CBFB73BD293DBE6F1",
+            "eventSha256": "2832B015AFC33821C4EA0F8B1C233F201D95003AC319DF382FBD0B003D406954"
+          },
+          "targetUtc": "2000-01-01T12:00:00+00:00",
+          "payloads": [
+            "S1BML0ZLClxiZWdpbmRhdGEKWD00Mgo=",
+            "S1BML01LoApcYmVnaW5kYXRhCktFUk5FTFNfVE9fTE9BRD0oJ2RhdGEnKQo=",
+            "S1BML01LClxiZWdpbmRhdGEKS0VSTkVMU19UT19MT0FEPSgnb2RkJykK"
+          ],
+          "outputSha256": "806B4F0287FC13FF71B484C202C1EFB824268D144535C48BAC4DB044B5513989"
+        },
+        "selection": {
+          "roles": null,
+          "metaKernelRole": "outer"
+        },
+        "resolvedMembers": [
+          {
+            "role": "odd",
+            "pin": {
+              "id": "odd",
+              "version": "1",
+              "source": "https://fixtures.invalid/odd",
+              "sha256": "D6E2951AA12D2D7E986DC07D6AB81843A339AD8BEF2BAA4D4F75BA0128F54CFB"
+            }
+          }
+        ],
+        "query": {
+          "operation": "Variable",
+          "name": "KERNELS_TO_LOAD",
+          "body": null,
+          "spacecraft": null,
+          "number": null,
+          "reading": null
+        },
+        "expectedSha256": "A9F82FE8B23BC903C1AB44A8B703C6620B58F9A2D600C26E6C032BE7D19A523C",
+        "limits": {
+          "perAssetBytes": 4096,
+          "orderedBytes": 67108864
+        }
+      },
+      "output": {
+        "numbers": [],
+        "strings": [
+          "data"
+        ],
+        "isNumeric": false
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "name": "v1-2-PoleRa",
+      "databaseFrom": "v1-three-PoleRa",
+      "selection": {
+        "roles": [
+          "pck"
+        ]
+      },
+      "query": {
+        "operation": "PoleRa",
+        "body": 2
+      },
+      "error": "InvalidValue"
+    },
+    {
+      "name": "v1-2-PrimeMeridian",
+      "databaseFrom": "v1-three-PoleRa",
+      "selection": {
+        "roles": [
+          "pck"
+        ]
+      },
+      "query": {
+        "operation": "PrimeMeridian",
+        "body": 2
+      },
+      "error": "InvalidValue"
+    },
+    {
+      "name": "v1-4-PoleRa",
+      "databaseFrom": "v1-three-PoleRa",
+      "selection": {
+        "roles": [
+          "pck"
+        ]
+      },
+      "query": {
+        "operation": "PoleRa",
+        "body": 4
+      },
+      "error": "InvalidValue"
+    },
+    {
+      "name": "v1-4-PrimeMeridian",
+      "databaseFrom": "v1-three-PoleRa",
+      "selection": {
+        "roles": [
+          "pck"
+        ]
+      },
+      "query": {
+        "operation": "PrimeMeridian",
+        "body": 4
+      },
+      "error": "InvalidValue"
+    }
+  ]
+}

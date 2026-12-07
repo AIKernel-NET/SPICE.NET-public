@@ -1,0 +1,5 @@
+tests/SPICE.NET.Validation/Fixtures/naif0012.tls -text -diff
+tests/SPICE.NET.Validation/Fixtures/iers-1996-tab5.1.txt -text -diff
+tests/SPICE.NET.Validation/Fixtures/finals2000A-selected.all -text -diff
+tests/SPICE.NET.Validation/Fixtures/SGP4-VER.TLE -text -diff
+tests/SPICE.NET.Validation/Fixtures/tcppver.out -text -diff

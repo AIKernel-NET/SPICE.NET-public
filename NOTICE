@@ -1,0 +1,14 @@
+SPICE.NET
+Copyright 2026 SPICE.NET contributors
+
+IERS Conventions (1996), Technical Note 21, Table 5.1. The UTF-8 transcription
+distributed with Orekit is provided under the Apache License, Version 2.0.
+Copyright 2002–2025 CS GROUP.
+
+The SGP4 routines in src/SPICE.NET.Core/Vallado are derived from Aaron
+Holincheck's C# port of David Vallado's SGP4 implementation. The port and
+its copies of the published verification fixtures come from aholinch/sgp4,
+revision 552cb1489a52c3023ae70cb6c7e239e84c5950fe. Its public-domain
+dedication and warranty disclaimer are in src/SPICE.NET.Core/Vallado/LICENSE.
+The underlying algorithm and verification cases accompany Vallado, Crawford,
+Hujsak and Kelso, "Revisiting Spacetrack Report #3", AIAA 2006-6753.

@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Version>0.1.0</Version>
+    <Description>Verified SPICE.NET calculations for an AIKernel capability host.</Description>
+    <BuildOutputTargetFolder>tools</BuildOutputTargetFolder>
+    <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="SPICE.NET.CapabilityValidation" />
+    <PackageReference Include="AIKernel.Abstractions" Version="[0.4.0]" PrivateAssets="all" />
+    <!-- The host loads one verified assembly. Compile the same SDK sources into that assembly. -->
+    <Compile Include="../SPICE.NET.Core/*.cs;../SPICE.NET.Core/Vallado/**/*.cs;../SPICE.NET.Data/*.cs" />
+    <Compile Include="../SPICE.NET.Cli/WireJson.cs" />
+    <None Include="../../LICENSE;../../NOTICE" Pack="true" PackagePath="/" />
+    <None Include="../SPICE.NET.Core/Vallado/LICENSE" Pack="true" PackagePath="licenses/Vallado/" />
+    <None Include="../../docs/design/capability.md" Pack="true" PackagePath="README.md" />
+    <None Include="$(IntermediateOutputPath)capability.rom.json" Pack="true" PackagePath="/" />
+  </ItemGroup>
+  <Target Name="GenerateCapabilityRom" BeforeTargets="_GetPackageFiles" DependsOnTargets="Build">
+    <GetFileHash Files="$(TargetPath)" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="AssemblyHash" />
+    </GetFileHash>
+    <PropertyGroup>
+      <RomTemplate>$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)/capability.rom.json.in'))</RomTemplate>
+      <RomContent>$(RomTemplate.Replace('__ASSEMBLY_SHA256__', $(AssemblyHash.ToLowerInvariant())))</RomContent>
+    </PropertyGroup>
+    <WriteLinesToFile File="$(IntermediateOutputPath)capability.rom.json" Lines="$(RomContent)" Overwrite="true" WriteOnlyWhenDifferent="true" />
+  </Target>
+</Project>

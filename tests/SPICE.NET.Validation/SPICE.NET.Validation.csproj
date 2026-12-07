@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Fixtures/text-kernel-archives.json" LogicalName="fixtures.text-kernel-archives.json" />
+    <EmbeddedResource Include="Fixtures/SGP4-VER.TLE" LogicalName="fixtures.SGP4-VER.TLE" />
+    <EmbeddedResource Include="Fixtures/tcppver.out" LogicalName="fixtures.tcppver.out" />
+    <EmbeddedResource Include="Fixtures/naif0012.tls" LogicalName="fixtures.naif0012.tls" />
+    <EmbeddedResource Include="Fixtures/iers-1996-tab5.1.txt" LogicalName="fixtures.iers-1996-tab5.1.txt" />
+    <EmbeddedResource Include="Fixtures/finals2000A-selected.all" LogicalName="fixtures.finals2000A-selected.all" />
+    <ProjectReference Include="../../src/SPICE.NET.Core/SPICE.NET.Core.csproj" />
+    <ProjectReference Include="../../src/SPICE.NET.Cspice/SPICE.NET.Cspice.csproj" />
+    <ProjectReference Include="../../src/SPICE.NET.Data/SPICE.NET.Data.csproj" />
+  </ItemGroup>
+</Project>

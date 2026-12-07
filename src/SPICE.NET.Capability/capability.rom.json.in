@@ -1,0 +1,13 @@
+{
+  "CapabilityId": "spice.net",
+  "Name": "SPICE.NET",
+  "Kind": 2,
+  "InvocationMode": 3,
+  "Version": "0.1.0",
+  "EntryPoint": "SpiceNet.Capability.SpiceInvoker",
+  "ArtifactUri": "tools/net11.0/SPICE.NET.Capability.dll",
+  "ArtifactHash": "__ASSEMBLY_SHA256__",
+  "ProvidedOperations": ["spice.time", "spice.coordinates", "spice.frame", "spice.spk", "spice.pck", "spice.sclk", "spice.window"],
+  "RequiredPermissions": ["spice.calculate"],
+  "Metadata": {}
+}

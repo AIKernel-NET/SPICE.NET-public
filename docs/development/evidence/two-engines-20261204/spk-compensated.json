@@ -1,0 +1,217 @@
+{
+  "schema": "spicenet.spk-candidate-b.v1",
+  "kernelSha256": "C1C7FEEAB882263FC493A9D5A5B2DDD71B54826CDF65D8D17A76126B260A49F2",
+  "sources": {
+    "SPICE.NET.Core.dll": "85b12ec6d8914e2e5baec62fdbc32f1900a23e3034e7b4c83cf904edc8319f35",
+    "SpkKernel.g.cs": "676a62392c0b921076b4f8c5174b9df50d20eb7d72c5cf21f053e228bb9ff0bd",
+    "SpkDaf.cs": "e589f112f35c2623ece9e2b1f76627961a991e4b0ec01f09c1634afd3ac7bdfc",
+    "Candidate.cs": "2ae26acdeb321059a005e574d589411afef2f6ab23e778dc86d60352d7131d0d",
+    "Program.cs": "7f642f54767c92dd1ff378e15f132d2d1a0b903c6677a1a0b8dca2a4f086930d",
+    "OrbitalAgreement.cs": "cb614c03e583a8a0d0c7773857c8267bb782dc8657328af0bd0a57364dda2ec6",
+    "canonicalMeridianSource": "75d278e7f84d328bee4053f9401b9acbe674a19fe45ddeea6d12feb041a4fcb2"
+  },
+  "utc": "2026-12-03T17:56:30.4602557+00:00",
+  "runtime": ".NET 10.0.15",
+  "os": "Microsoft Windows 10.0.26300",
+  "architecture": "X64",
+  "logicalProcessors": 8,
+  "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+  "stopwatchFrequency": 10000000,
+  "epochs": 10000,
+  "epochStepEtSeconds": 3600,
+  "firstEt": 0,
+  "orderedPairs": [
+    "301 relative to 399",
+    "399 relative to 301"
+  ],
+  "frame": 1,
+  "states": 20000,
+  "termsPerBlock": 4,
+  "queryChunkWidth": 64,
+  "repetitions": 3,
+  "warmupsPerMode": 1,
+  "controlGate": {
+    "stateRows": 20000,
+    "comparedComponents": 120000,
+    "differentComponents": 0,
+    "differentBits": 0,
+    "nonfiniteComponents": 0,
+    "firstFailedRow": null,
+    "firstFailedComponent": null,
+    "passed": true
+  },
+  "precision": {
+    "components": 120000,
+    "minimumDigits": 14,
+    "p01Digits": 15,
+    "medianDigits": 16,
+    "histogramZeroThroughSeventeen": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      54,
+      49462,
+      19478,
+      51006
+    ],
+    "meetsMinimumNine": true,
+    "meetsTargetTwelve": true
+  },
+  "firstWorst": {
+    "row": 166,
+    "target": 301,
+    "observer": 399,
+    "et": 298800,
+    "component": "vx",
+    "meridian": 0.9638417082758527,
+    "candidate": 0.9638417082758521
+  },
+  "rows": [
+    {
+      "mode": "direct",
+      "workers": 1,
+      "bitGate": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 0,
+        "differentBits": 0,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": null,
+        "firstFailedComponent": null,
+        "passed": true
+      },
+      "meridianSeconds": [
+        0.038612,
+        0.0826538,
+        0.2040695
+      ],
+      "candidateSeconds": [
+        0.0778964,
+        0.0653658,
+        0.3817107
+      ],
+      "meridianEvaluationsPerSecond": 241973.14582027687,
+      "candidateEvaluationsPerSecond": 256751.2747700792,
+      "ratio": 1.0610734257295587
+    },
+    {
+      "mode": "chunked",
+      "workers": 1,
+      "bitGate": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 0,
+        "differentBits": 0,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": null,
+        "firstFailedComponent": null,
+        "passed": true
+      },
+      "meridianSeconds": [
+        0.0433566,
+        0.0310373,
+        0.0378882
+      ],
+      "candidateSeconds": [
+        0.0710826,
+        0.0926558,
+        0.1187639
+      ],
+      "meridianEvaluationsPerSecond": 527868.8351518415,
+      "candidateEvaluationsPerSecond": 215852.6503467673,
+      "ratio": 0.4089134193434194
+    },
+    {
+      "mode": "chunked",
+      "workers": 2,
+      "bitGate": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 0,
+        "differentBits": 0,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": null,
+        "firstFailedComponent": null,
+        "passed": true
+      },
+      "meridianSeconds": [
+        0.0996556,
+        0.0273288,
+        0.0161816
+      ],
+      "candidateSeconds": [
+        0.1151278,
+        0.1722597,
+        0.2220188
+      ],
+      "meridianEvaluationsPerSecond": 731828.6935394163,
+      "candidateEvaluationsPerSecond": 116103.76658034352,
+      "ratio": 0.1586488308060446
+    },
+    {
+      "mode": "chunked",
+      "workers": 4,
+      "bitGate": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 0,
+        "differentBits": 0,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": null,
+        "firstFailedComponent": null,
+        "passed": true
+      },
+      "meridianSeconds": [
+        0.1675637,
+        0.134027,
+        0.1625717
+      ],
+      "candidateSeconds": [
+        0.2635716,
+        0.2001616,
+        0.1491418
+      ],
+      "meridianEvaluationsPerSecond": 123022.64170209205,
+      "candidateEvaluationsPerSecond": 99919.26523369119,
+      "ratio": 0.8122022405896038
+    },
+    {
+      "mode": "chunked",
+      "workers": 40,
+      "bitGate": {
+        "stateRows": 20000,
+        "comparedComponents": 120000,
+        "differentComponents": 0,
+        "differentBits": 0,
+        "nonfiniteComponents": 0,
+        "firstFailedRow": null,
+        "firstFailedComponent": null,
+        "passed": true
+      },
+      "meridianSeconds": [
+        0.0744655,
+        0.2706526,
+        0.0561003
+      ],
+      "candidateSeconds": [
+        0.1702353,
+        0.217239,
+        0.241981
+      ],
+      "meridianEvaluationsPerSecond": 268580.7521603964,
+      "candidateEvaluationsPerSecond": 92064.50038897252,
+      "ratio": 0.34278145268575166
+    }
+  ]
+}

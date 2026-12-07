@@ -1,0 +1,89 @@
+{
+  "schema": "spice.nutation-series.v1",
+  "mode": "baseline",
+  "startedUtc": "2026-12-03T17:50:35.0886812+00:00",
+  "endedUtc": "2026-12-03T17:50:35.450656+00:00",
+  "conditions": {
+    "operation": "iau1980-106-vallado-geometric/1",
+    "direction": "ModToTod",
+    "positionKm": {
+      "x": 2751,
+      "y": -1395,
+      "z": 6200
+    },
+    "frame": "MOD to TOD",
+    "epochScale": "TT nanoseconds from J2000",
+    "firstEpochNs": -30295296000000000,
+    "lastEpochNs": 30295296000000000,
+    "epochStepNs": 315576000000000,
+    "epochSha256": "194d821ec855c9a3e2f426e1737147f68b233afd30622dac3aecf9595afbc892",
+    "id": "IERS-1996-table-5.1",
+    "version": "Orekit-13.0-51ff8007",
+    "sha256": "584C2FD400A65495C49C396B62D6C80199564219E11A72F94B2DB41B1199632C",
+    "termCount": 106,
+    "samples": 193,
+    "warmup": 3,
+    "repetitions": 15,
+    "logicalTermWidth": 16,
+    "os": "Microsoft Windows 10.0.26300",
+    "runtime": ".NET 10.0.14",
+    "architecture": "X64",
+    "processorCount": 8,
+    "cpu": "Intel(R) Xeon(R) E-2174G CPU @ 3.80GHz",
+    "stopwatchFrequency": 10000000,
+    "outputComponents": [
+      "positionX",
+      "positionY",
+      "positionZ",
+      "longitude",
+      "obliquity",
+      "meanObliquity",
+      "geometricEquinox",
+      "equationOfEquinoxes1994"
+    ]
+  },
+  "measurements": [
+    {
+      "engine": "Meridian",
+      "dispatch": "Direct",
+      "degree": 1,
+      "ticks": [
+        32517,
+        39130,
+        27050,
+        22565,
+        80675,
+        28454,
+        24889,
+        23210,
+        612993,
+        370925,
+        72698,
+        27620,
+        31344,
+        88906,
+        54571
+      ],
+      "processAllocatedBytes": [
+        52632,
+        52632,
+        52632,
+        52632,
+        52632,
+        52632,
+        52632,
+        52632,
+        52632,
+        52632,
+        52632,
+        52632,
+        52632,
+        52632,
+        52632
+      ],
+      "p50Milliseconds": 3.2517,
+      "p99Milliseconds": 61.2993,
+      "epochsPerSecond": 18828.692716385256
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+PASS  NAIF naif0012.tls: 5257 bytes, 28 rows, 27 positive transitions, SHA-256 678E32BDB5A744117A467CD9601CD6B373F0E9BC9BBDE1371D5EEE39600A039B
+Time reference |delta|: str2et_c=398 ns; et2utc_c=38 ns
+PASS  27 UTC leap boundaries (1 ns), exact TAI/TT origin, all 16 scale pairs, JSON replay and coverage
+Precession Pmat76 column 1 |dx,dy,dz|=0.000E+000,1.084E-019,5.421E-020
+Precession Pmat76 column 2 |dx,dy,dz|=0.000E+000,0.000E+000,0.000E+000
+Precession Pmat76 column 3 |dx,dy,dz|=0.000E+000,2.647E-023,0.000E+000
+PASS  precession J2000 identity, inverse max |dr|=2.037E-012 km, model limits and replay
+Nutation |dpsi,deps,eqeq94|=1.169E-019,2.711E-020,1.071E-018 rad
+Nutm80 column 1 |dx,dy,dz|=0.000E+000,1.050E-019,4.574E-020
+Nutm80 column 2 |dx,dy,dz|=1.050E-019,0.000E+000,2.846E-018
+Nutm80 column 3 |dx,dy,dz|=4.574E-020,1.439E-017,0.000E+000
+TEME zero-meridian to TOD |dRA|=1.084E-019 rad
+Vallado Rev2 (using observed IERS values) |dx,dy,dz|=2.771881E-004, 7.283199E-005, 4.523819E-005 km
+TEME roundtrip |dx,dy,dz|=9.094947E-013, 9.094947E-013, 9.094947E-013 km
+Vallado Rev2 (using published EOP) |dx,dy,dz|=1.318237E-005, 1.730718E-006, 4.887897E-008 km
+Earth rotation ERFA GMST82 |delta|=5.995204E-015 rad
+PASS  Earth orientation: UTC leap, observed-only EOP, inclusive endpoints, resource limits and JSON replay
+Full frame chain / SOFA |dx,dy,dz|=1.296E-011,1.819E-012,9.095E-013 km; |dlat,dlon|=3.792E-012,1.554E-015 rad; |dh|=1.364E-012 km
+Full chain |dlat| vs decimal bisection=0.000E+000 rad; geodetic reconstruction=2.145E-012 km
+Full frame chain reverse |dr|=3.750E-012 km; JSON replay of all five stages verified
+PASS  batch max degree 1: 0, 1, 24, 512 objects; 0 bit differences; 512-object median of 7 = 1.291 ms
+PASS  batch max degree 2: 0, 1, 24, 512 objects; 0 bit differences; 512-object median of 7 = 0.695 ms
+PASS  batch max degree 4: 0, 1, 24, 512 objects; 0 bit differences; 512-object median of 7 = 0.428 ms
+PASS  ordered batch replay, deterministic failures, object limits; 40-way performance unmeasured
+WGS84 / SOFA gd2gc  |dx|=0.0000E+000 km  |dy|=5.1159E-013 km  |dz|=0.0000E+000 km
+WGS84 / SOFA gc2gd  |dlat|=0.0000E+000 rad  |dlon|=0.0000E+000 rad  |dheight|=6.4032E-013 km  reconstruction=4.5475E-013 km; iterations=5
+PASS  WGS84 axes, underground/near-pole/high-altitude round trips, JSON replay, fail-closed inputs and resources
+PASS  kernel store: 5257 bytes verified on reopen, 2 versions, 4 concurrent receipts, tamper rejected
+PASS  pinned HTTP retrieval, size limit, integrity, missing source and cancellation (offline)
+Ellipse E= -1.3100 rad  |dr|=4.232E-009 km  |dv|=2.293E-012 km/s  |dEnergy|=1.066E-014 km2/s2  |dh|=1.312E-011 km2/s
+Ellipse E=  0.0000 rad  |dr|=7.780E-009 km  |dv|=7.099E-012 km/s  |dEnergy|=7.105E-015 km2/s2  |dh|=3.638E-012 km2/s
+Ellipse E=  1.6300 rad  |dr|=2.291E-009 km  |dv|=1.074E-012 km/s  |dEnergy|=0.000E+000 km2/s2  |dh|=8.135E-012 km2/s
+Ellipse E=  3.1416 rad  |dr|=7.779E-009 km  |dv|=2.898E-012 km/s  |dEnergy|=0.000E+000 km2/s2  |dh|=1.091E-011 km2/s
+Ellipse E=  6.9832 rad  |dr|=3.020E-009 km  |dv|=2.257E-012 km/s  |dEnergy|=0.000E+000 km2/s2  |dh|=1.091E-011 km2/s
+NAIF CSPICE prop2b_c published half-period state (5 decimals)
+   x  reference=        -0.00000  actual=  8.2718061255302767E-25  |delta|=8.2718E-025 km
+   y  reference= -70710678.11865  actual=     -70710678.118654743  |delta|=4.7386E-006 km
+   z  reference= -70710678.11865  actual=     -70710678.118654758  |delta|=4.7535E-006 km
+  vx  reference=         0.00000  actual=   5.467197190602151E-18  |delta|=5.4672E-018 km/s
+  vy  reference=         0.04464  actual=    0.044643052955420509  |delta|=3.0530E-006 km/s
+  vz  reference=        -0.04464  actual=   -0.044643052955420502  |delta|=3.0530E-006 km/s
+PASS  replay and reverse-order parallel propagation for 24 objects (bitwise states)
+PASS  coverage endpoints, unsupported orbit, nonfinite inputs, numerical range, tolerance, iteration and Cartesian error limits
+All checks passed.
