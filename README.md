@@ -4,6 +4,8 @@ SPICE.NET is a .NET port of the SPICE toolkit developed by NASA/JPL's Navigation
 
 [日本語](README-jp.md) · [Two-body equations (Japanese)](docs/design/two-body.md) · [Verification results (Japanese)](docs/development/evidence/two-body-20261203/README.md) · [Lean proof ledger (Japanese)](lean/README.md)
 
+Version 0.1.0 implements a verified subset of the SPICE toolkit in .NET. It includes registered text kernels, type 1 spacecraft clocks, IAU body rotations and SPK evaluation with supported reception corrections. The optional Monolith Capability exposes seven operations. See the [verified scope and compatibility notes](docs/release-notes/0.1.0.md) and [security reporting policy](SECURITY.md).
+
 ## Repository layout
 
 The DB loader and manager register immutable sets of pinned assets and can fetch missing members over HTTPS. Time, frame, two-body and SGP4 calculations can run against a registered set and replay from a standalone record. [DB design](docs/design/db-manager.md) · [CLI commands](skills/spice-net-cli/references/database.md)

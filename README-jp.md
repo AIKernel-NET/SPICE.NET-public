@@ -4,6 +4,8 @@ SPICE.NET は、NASA/JPL の Navigation and Ancillary Information Facility（NAI
 
 [English](README.md) · [二体伝搬の計算仕様](docs/design/two-body.md) · [検証結果](docs/development/evidence/two-body-20261203/README.md) · [Lean 証明義務台帳](lean/README.md)
 
+0.1.0 は SPICE ツールキットのうち検証済みの範囲を .NET に移植した版です。登録済みのテキストカーネル、型1の探査機時計、IAU 天体固定系、対応する受信補正を含む SPK 評価を扱い、Monolith 用 Capability から7操作を呼び出せます。[検証済み範囲と互換性](docs/release-notes/0.1.0.md) · [セキュリティの報告方法](SECURITY.md)
+
 ## 構成
 
 DB Loader／DB Manager は HTTPS から不足資産を取得し、版付きのセットとして登録します。時刻・座標、二体伝搬、SGP4 で使用したセットを特定し、記録単体から結果を再現できます。[DB 設計](docs/design/db-manager.md) · [CLI 手順](skills/spice-net-cli/references/database.md)
