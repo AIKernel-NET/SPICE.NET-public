@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SPICE.NET.Capability/SPICE.NET.Capability.csproj" />
+    <PackageReference Include="AIKernel.Abstractions" Version="[0.4.0]" />
+    <PackageReference Include="ModelContextProtocol.Core" Version="[2.2.0]" />
+  </ItemGroup>
+</Project>

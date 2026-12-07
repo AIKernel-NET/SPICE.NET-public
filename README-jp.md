@@ -15,6 +15,7 @@ DB Loader／DB Manager は HTTPS から不足資産を取得し、版付きの�
 - `src/SPICE.NET.Data` は計算に使用する外部データの出典、版、有効期間、SHA-256 を管理します。
 - `src/SPICE.NET.Provider` は AIKernel との接続を担うプロジェクトです。
 - `src/SPICE.NET.Capability` は .NET 11 の AIKernel・Monolith から SDK の計算を呼び出すパッケージです。[操作一覧と導入手順](docs/design/capability.md)
+- `src/SPICE.NET.Mcp` は同じ7操作を .NET 11 のローカル MCP サーバから呼び出せます。[ビルド・引数・Replay](skills/spice-net-mcp/SKILL.md)
 - `tests/SPICE.NET.Validation` は解析解・公開参照値・Replay の照合を実行する検証プログラムです。
 - `lean` には数式の証明と未解決の証明義務を記録します。
 

@@ -15,6 +15,7 @@ The DB loader and manager register immutable sets of pinned assets and can fetch
 - `src/SPICE.NET.Data` manages the source, version, validity interval and SHA-256 of the data assets used in a calculation.
 - `src/SPICE.NET.Provider` contains the project scaffold for AIKernel integration.
 - `src/SPICE.NET.Capability` packages the managed SDK for AIKernel and Monolith on .NET 11. [Operations and installation](docs/design/capability.md)
+- `src/SPICE.NET.Mcp` exposes the same seven operations over local MCP stdio on .NET 11. [Build, tool arguments and Replay](skills/spice-net-mcp/SKILL.md)
 - `tests/SPICE.NET.Validation` compares results with analytical solutions, published reference values and replayed computations.
 - `lean` contains the mathematical proofs and the ledger of outstanding proof obligations.
 
